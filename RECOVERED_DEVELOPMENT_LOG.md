@@ -1,0 +1,34 @@
+# Brain 6: reconstructed native physical integration
+
+The cloud workspace reset during development. The published M13 source archive and exact private 4,096-cell continuous checkpoint were recovered byte-for-byte. Some newer unpublished code was reconstructed and re-tested. Treat each reconstructed experiment below as a new measured run, not the lost original byte sequence or a continuation of a different founder.
+
+## Native continuous lineage (private checkpoint, aggregate evidence only)
+
+At tick 306 the actual continuous atom-derived founder lineage contains 4,096 living, individually functional native cells and 4,095 actual funded births. The old dense restore exceeded available RAM; an indexed immutable history archive and live alias resolver were validated first on an actual native 4→16-cell lineage. A disk-indexed census of the actual original recorded checkpoint measured 7,258,689 graph nodes, 370,287 reachable live nodes and 6,888,402 archive-exclusive nodes, with 4,461,479 recorded history items. Actual native 4,096-cell selective restore completed in 93.415 seconds with about 586 MiB peak RSS. Exact nested audit and source identity matched the original. No new physical ticks were advanced in that restore. Independently verified finalized private immutable pair; a distinct actual pair reopen matched tick 306 and all 4,096 living cells. No private checkpoint, database, graph, live dump, or per-cell diagnostic is included here.
+
+## Real reconstructed whole-body functions
+
+Fresh M13 32-cell native specimen, born t116; matched comparison t125–134 (ten ticks), 32 functional in all four arms, actual maintenance 4.8 units per arm, no unmet maintenance or damage. Source-inclusive conservation errors below 1e-9. Active arm: 108 paid local rest decisions, 12 paid receipt closures, 96 actual movements, eight positive subset fallback ticks, seven ticks with all three mechanisms jointly acting, 35 actual stoichiometric oxidation reactions. The three comparison arms exercised genuine masked physical policies. At initial same-present t125, cell 29 declined a charged parcel accepted by the receipt-mask control; actual accepted control amount 0.009127214733835728. Its thirteen selected rest cells actually moved in the rest-mask control. Later trajectories differ, so only the initial comparison warrants a same-present claim. Resident energy: 195.5299128519595 active, 195.515919289557 receipt mask, 195.4679977794108 rest mask, 195.5153603050889 combined path/subset mask. Receipt mask had 36 rather than 35 oxidation reactions: a real tradeoff. The combined mask disables both local subset and contact preservation, not an isolated contact-only effect. The reconstructed diagnostic report did not record explicit interval digestion or X-gap rows, so no claim about them. Actual waste and spent co-reactant clearance occurred (314 recorded rows each arm); nine local nutrient transfer rows each. No general welfare, consciousness, or human-like emotions claimed. Source guard code rejects unauthorized receipt/release and movement phases before payment. Receipt-v3 core source and scheduler match the previously verified hashes exactly.
+
+## Partial birth and new native 256-cell experiment
+
+The prior fresh 256-capacity body stalled at 128 because whole batches were vetoed on actual geometry. A conservative source-derived candidate subset guard admits only safe source-proposed endpoints and charges actual accepted parent partition. Rejected material and parent remain unchanged; actual attempted RNG progresses, and positive exterior matter is never deleted to permit growth. In a reconstructed controlled two-cell experiment at t44, existing .01 complex substrate obstructed one candidate. The guard accepted the other exact source daughter, resulting in three functional cells. Ten further native ticks reached four, with material and energy residuals about 1.14e-13.
+
+A new independently grown finite M13 body actually reached 256 functional native cells at tick 166 and completed ten settle ticks through 176. Every one performed actual fuel uptake, symbolic co-reactant uptake, oxidation, signed charge exchange and maintenance. Six physical veto batches were recorded. 6,724 actual oxidation reactions; all 256 healthy, no unmet maintenance. Final source audit absolute matter 9.09e-13 / energy 1.00e-11 / charge 4.44e-16. Peak RSS about 185 MiB. Separate fresh lineage, not the continuous 4,096 parent, not the earlier interrupted 252-cell run and not a general behavior or 8192-cell claim.
+
+## Signal-safe motion and substrate transport
+
+Reconstructed actual M13 native32 t122 same-present physical proposal: baseline moved 22, cost .017716805697085197, lost one of 35 sampled physical contacts. Signal-safe constraint admitted 21 exact source endpoints, cost .016790200786437868, retained all 35 previous valid exposed signal sample paths; original components [24,5,2,1] stayed intact instead of fragmenting. This establishes physical path availability, not guaranteed signal receipt or global network integration. All 32 maintained, geometry and conservation verified, invasive direct phase calls rejected.
+
+Guarded complementary-substrate exterior diffusion: only actual existing finite substrate transferred between clear adjacent physical voxels using source gradient semantics; debit before credit, no ATP grant, no arbitrary delivery, no material deletion. Small matched atom-derived fixture ordinary control remained one cell to t180; guarded actual gradient produced a funded daughter at t22, two living at t180. Mass residual zero and energy residual about -4.26e-14. Four tests passed. This is an isolated new explicit source rule and not evidence of new births in the continuous 4096 checkpoint.
+
+## Run the public source
+
+Extract into an empty directory. All files are code and synthetic initial seed fixtures only. The previous original source reviews remain published; this bundle is the newer separately reconstructed branches. From the ZIP root:
+
+- `cd full32 && python -B verify_full_rebuilt.py` (creates a fresh local measured experimental report).
+- `cd subset_birth256 && python -B -m unittest test_rebuilt_subset -v && python -B verify_partial_rebuilt.py`.
+- `cd subset_birth256 && python -B run_rebuilt256.py` (requires a new empty run directory; finite native growth can be slow).
+- From root, `PYTHONPATH="$PWD/lazy:$PWD/native_runtime" UNKNOWN_NATIVE_RUNTIME="$PWD/native_runtime" python -B -m unittest discover -s lazy -p 'test_*.py' -v` (small native selective replay, durable pair save/reopen, gradient tests; no private body needed).
+- `census.py` is optional code for trusted owner-local explicit checkpoints. No actual private checkpoint is bundled.
+- Source file sizes and hashes in RECOVERED_SOURCE_MANIFEST.json. These are cloud Python tests; Android resource/performance remains unverified.

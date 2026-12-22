@@ -1,0 +1,30 @@
+{
+  "M14_DEVELOPMENT_LOG.md": {
+    "bytes": 4938,
+    "sha256": "01a11940ced2db35d1530ad8aeccd5c4bdc8e080b009981499d4c553898c8a6b"
+  },
+  "RECOVERED_DEVELOPMENT_LOG.md": {
+    "bytes": 6876,
+    "sha256": "fd32b80cb4ed6c2556bae33e384d42096437e0523cb07a4459e6262afa00c435"
+  },
+  "RECOVERED_SOURCE_MANIFEST.json": {
+    "bytes": 38922,
+    "sha256": "e4102625a99d2c5c2bc916d1a6dceb4dff78dc3737cd9864b4573c4e93eef532"
+  },
+  "Unknown_Brain6_Reconstructed_Native_Source.zip": {
+    "bytes": 535897,
+    "sha256": "2c4755b5330c21338ac93257d0555acb46af98c34342926aea03d4fcafcaf603"
+  },
+  "Unknown_M14_Exterior_Charge_Guarded_Source.zip": {
+    "bytes": 215538,
+    "sha256": "a86675c23913babc1cc4122046d4f641bc5a420b40f5c29152802461aa0648c6"
+  },
+  "Unknown_M14_Full64_Integrated_Source.zip": {
+    "bytes": 212012,
+    "sha256": "68f739f376eb77195d93b0cd2153e171994410fb77e9cf7a9cee3a15c35c98e7"
+  },
+  "Unknown_M14_Native_Successor_Delta_Source.zip": {
+    "bytes": 21634,
+    "sha256": "062c7dc99db5f579f117f172bb1aa9e23e93af581f736937a6dd046a9b43c2ee"
+  }
+}
