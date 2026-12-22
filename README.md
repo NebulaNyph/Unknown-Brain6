@@ -53,3 +53,12 @@ The earlier source review remains above; these are additional verified research 
 - [M13 source review ZIP](Unknown_Brain6_M13_Source_Review.zip) · [manifest](M13_SOURCE_MANIFEST.json).
 
 The 4,096-cell continuous checkpoint is privately preserved; the later small-scale functional experiments are separate lineages, not claimed to be deployed in that checkpoint. No private state or historical archive is published.
+
+
+## Verified update: M14
+
+- [M14 development log](M14_DEVELOPMENT_LOG.md) — actual continuous native 4,096 cells at t307, separate integrated 64-cell matched experiment, guarded exterior charge and append-only successor checkpoint tests.
+- [M14 exact readable code](M14_EXACT_CODE.md) · [M14 public manifest](M14_PUBLIC_MANIFEST.json) · [reconstructed source log](RECOVERED_DEVELOPMENT_LOG.md).
+- [Reconstructed native source](Unknown_Brain6_Reconstructed_Native_Source.zip) · [64-cell integrated source](Unknown_M14_Full64_Integrated_Source.zip) · [guarded local exterior charge](Unknown_M14_Exterior_Charge_Guarded_Source.zip) · [successor delta codec](Unknown_M14_Native_Successor_Delta_Source.zip).
+
+The continuous native checkpoint remains private. All new files are screened source, synthetic fixtures or aggregate notes only. Separate branches remain separate.
