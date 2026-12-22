@@ -42,3 +42,14 @@ For local nutrient and physical episode tests, use the source branches and comma
 - [Download the M7 and early M8 source review ZIP](Unknown_Brain6_M7_Source_Review.zip) · [M7 source manifest](M7_SOURCE_MANIFEST.json)
 
 The earlier source review remains above; these are additional verified research branches. No saved organism states or private archives are included.
+
+
+## Verified update: M8 through M13
+
+- [M8–M9 development log](M8_M9_DEVELOPMENT_LOG.md) · [M8–M9 source index](M8_SOURCE_INDEX.md) · [guarded digestion code](M8_GUARDED_CODE.md) · [finite co-reactant and choice code](M9_CO_REACTANT_AND_CHOICE_CODE.md).
+- [M8–M9 source review ZIP](Unknown_Brain6_M8_Source_Review.zip) · [manifest](M8_SOURCE_MANIFEST.json).
+- [M13 development log](M13_DEVELOPMENT_LOG.md) documents independent 4,096-cell native lineage integrity, matched experiments through M13, and measured negative outcomes.
+- [M13 source index](M13_SOURCE_INDEX.md) · [M10–M11 transport code](M10_M11_CODE.md) · [M12 regulated signal code](M12_CODE.md) · [M13 signal-to-motor code](M13_MOTOR_CODE.md).
+- [M13 source review ZIP](Unknown_Brain6_M13_Source_Review.zip) · [manifest](M13_SOURCE_MANIFEST.json).
+
+The 4,096-cell continuous checkpoint is privately preserved; the later small-scale functional experiments are separate lineages, not claimed to be deployed in that checkpoint. No private state or historical archive is published.
