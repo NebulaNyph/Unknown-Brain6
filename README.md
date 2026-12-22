@@ -33,3 +33,12 @@ The full 4096-scale test is compute-intensive. For the native active 16-cell M5 
     python -B test_active_checkpoint.py
 
 For local nutrient and physical episode tests, use the source branches and commands listed in SOURCE_INDEX.md. Their history and material data come from fresh synthetic test fixtures, never an existing live organism.
+
+
+## Verified update: M7 integration and early M8 choice
+
+- [M7 development log](M7_DEVELOPMENT_LOG.md) — actual 64/128 M6 nutrient transport, exact active checkpoint replay, 16-cell M7 waste clearance, and bounded M8 physical rest/motion choice.
+- [M7 source index](M7_SOURCE_INDEX.md) · [M7 waste and integration source](M7_WASTE_AND_INTEGRATION_CODE.md) · [M6 active persistence source](M6_ACTIVE_PERSISTENCE_CODE.md)
+- [Download the M7 and early M8 source review ZIP](Unknown_Brain6_M7_Source_Review.zip) · [M7 source manifest](M7_SOURCE_MANIFEST.json)
+
+The earlier source review remains above; these are additional verified research branches. No saved organism states or private archives are included.
