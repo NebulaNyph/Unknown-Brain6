@@ -1,0 +1,3380 @@
+{
+  "excludes": [
+    "saved organism/replay/diagnostic graphs",
+    "private archives",
+    "personal data",
+    "credentials",
+    "pickle loaders or payloads",
+    "caches",
+    "unrelated files"
+  ],
+  "files": {
+    "brain6_native_m10_active_persistence/README.md": {
+      "bytes": 2073,
+      "sha256": "4a8028b09b97c5333f41930cf589aaa68b4e16006172f09e00692b2fc2abac92"
+    },
+    "brain6_native_m10_active_persistence/active_checkpoint.py": {
+      "bytes": 26961,
+      "sha256": "61b490fb1ae973a193525ee8061cae69d51e875982f24d0f4cbf7090210d8fc2"
+    },
+    "brain6_native_m10_active_persistence/export_replay.py": {
+      "bytes": 8904,
+      "sha256": "a77d30d82d17edae1f243fc192cd99b24cfefcfee0744d4b7a8795745cd84557"
+    },
+    "brain6_native_m10_active_persistence/negative_controls_rerun.log": {
+      "bytes": 525,
+      "sha256": "03fd06b3db7a04e55ee09fb7bd3537fa5ed3c16189f87db95345de1b8de7a38a"
+    },
+    "brain6_native_m10_active_persistence/runtime/acquisition_trial.py": {
+      "bytes": 3564,
+      "sha256": "99f0e42fdce979342dcf695e5f0209e1ad12c9e675caf15b2e9ee2ee67bfdd9c"
+    },
+    "brain6_native_m10_active_persistence/runtime/autonomous_signals.py": {
+      "bytes": 4252,
+      "sha256": "112e809b80ed636321d01d05e35d1e20def9ce1e6a2c5b605e18f22dde925c35"
+    },
+    "brain6_native_m10_active_persistence/runtime/birth_guard.py": {
+      "bytes": 2476,
+      "sha256": "e0fa770676c833b8cbaa122170fbb795c20c807b633e5579f52e0786bec6e3f9"
+    },
+    "brain6_native_m10_active_persistence/runtime/cached_communication.py": {
+      "bytes": 1096,
+      "sha256": "28b960c8ab378d060cfa39809fea45c89c775be2d9fc487406ebcb32fbea8bd8"
+    },
+    "brain6_native_m10_active_persistence/runtime/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m10_active_persistence/runtime/communication.py": {
+      "bytes": 8078,
+      "sha256": "f98f9217477bb9172cedc1c60b8626cd1934f90afcd1c5b536637056448256e7"
+    },
+    "brain6_native_m10_active_persistence/runtime/digestion.py": {
+      "bytes": 12835,
+      "sha256": "e1c8f7e916087d93a427fcfb14653b393a58721065c0fc257c9a8b933500cf04"
+    },
+    "brain6_native_m10_active_persistence/runtime/digestion_episodes.py": {
+      "bytes": 11256,
+      "sha256": "4d1348b7b0df446c1412fe853841bf9acdb852626d377fec0f3c66f856e6757d"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m10_active_persistence/runtime/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m10_active_persistence/runtime/embodied.py": {
+      "bytes": 7189,
+      "sha256": "50beb78334e4f5a8626c468fbd1a90e2733db964bf9baddfcd470a62d0591c22"
+    },
+    "brain6_native_m10_active_persistence/runtime/endogenous_history.py": {
+      "bytes": 2724,
+      "sha256": "434930720668eabb6badb61be4d1f8f568af149c3df72b611f5966c09b295af0"
+    },
+    "brain6_native_m10_active_persistence/runtime/episodic_history.py": {
+      "bytes": 7288,
+      "sha256": "ef7de0275c7fa386f69825c6d90169f101065f6bd74ced3d8d72104af3da0c56"
+    },
+    "brain6_native_m10_active_persistence/runtime/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m10_active_persistence/runtime/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m10_active_persistence/runtime/foundation.py": {
+      "bytes": 20668,
+      "sha256": "713d2ba769028da2aea48fe4aefea7154e6cc6f5d90a1687b509e5bd205533a5"
+    },
+    "brain6_native_m10_active_persistence/runtime/fuel_adaptation.py": {
+      "bytes": 3994,
+      "sha256": "cda8db09078b84bc20e863dc34bffdf111f1dd494021e20be945e798329f867d"
+    },
+    "brain6_native_m10_active_persistence/runtime/group_motion.py": {
+      "bytes": 9143,
+      "sha256": "f4762983c7f41a13413fcd95dab285943b8138b0be82c6adfeafcd84aece9dbf"
+    },
+    "brain6_native_m10_active_persistence/runtime/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m10_active_persistence/runtime/interoceptive_choice.py": {
+      "bytes": 4948,
+      "sha256": "68f21bd44dea49aefe05e9cb5d3e985685e3b15f4651dd60c643b2ab3de8ae77"
+    },
+    "brain6_native_m10_active_persistence/runtime/m10_integrated.py": {
+      "bytes": 2356,
+      "sha256": "101c05a3a77647af509ce742ab8aeac27493cbba6abb99483080b14d678c7885"
+    },
+    "brain6_native_m10_active_persistence/runtime/m4_integrated.py": {
+      "bytes": 4470,
+      "sha256": "fe5dab547275b2ac28adde6b7bd8acdeed02c8a9e14fc31bf73fe39db735a55d"
+    },
+    "brain6_native_m10_active_persistence/runtime/m5_integrated.py": {
+      "bytes": 6864,
+      "sha256": "cb5730436ae01ea6303e7b72998a6d462261f78fb3707724661de13902f63fb2"
+    },
+    "brain6_native_m10_active_persistence/runtime/m6_integrated.py": {
+      "bytes": 6966,
+      "sha256": "6a537f32894ef452e34dfdc9b195c358b303a71b84b04c24d5b6961015a97047"
+    },
+    "brain6_native_m10_active_persistence/runtime/m7_integrated.py": {
+      "bytes": 6536,
+      "sha256": "b6bc5c6178096c820c5fa98bcf02571fa8c646088adf91b6f11b99361050b001"
+    },
+    "brain6_native_m10_active_persistence/runtime/m8_integrated.py": {
+      "bytes": 2466,
+      "sha256": "9380aff306201258bc88c71401a29c190a89440b90d5aa39511fa358b14a2690"
+    },
+    "brain6_native_m10_active_persistence/runtime/m9_integrated.py": {
+      "bytes": 4662,
+      "sha256": "67fbc83def731b22435d41237ce34a87387545e986838cf99b76019189ac20c8"
+    },
+    "brain6_native_m10_active_persistence/runtime/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m10_active_persistence/runtime/motion_outcomes.py": {
+      "bytes": 3991,
+      "sha256": "baf4fa5694e0be3019068953ffb6b10e9419456b2adc6371fd13248443186473"
+    },
+    "brain6_native_m10_active_persistence/runtime/native_history.py": {
+      "bytes": 8444,
+      "sha256": "59ca5b17884530c8c61af3e71eaf3fa9f76695265163cba3d46f6f3eb070457a"
+    },
+    "brain6_native_m10_active_persistence/runtime/native_motion.py": {
+      "bytes": 5021,
+      "sha256": "49717b9f9b1c5516c46fd9bfc93babcee7fcf1a7824f7b7c307532f8cb921f1b"
+    },
+    "brain6_native_m10_active_persistence/runtime/nutrient_transport.py": {
+      "bytes": 6673,
+      "sha256": "ad491ba4467b4244caf6ead02ed1f3747aede2df6cdb69ee8c4915897061c178"
+    },
+    "brain6_native_m10_active_persistence/runtime/outcome_history.py": {
+      "bytes": 5026,
+      "sha256": "8a28a01f5aafaab5fed580ed2064fcfbba87030f4e19b4e62bbea9b6b8249342"
+    },
+    "brain6_native_m10_active_persistence/runtime/oxidant_transport.py": {
+      "bytes": 6682,
+      "sha256": "391b4be66b7b847ffa67644f992ac93844371e3bebc56426129cda1c63233d1f"
+    },
+    "brain6_native_m10_active_persistence/runtime/respiration.py": {
+      "bytes": 7844,
+      "sha256": "60089ac60ab7b5f13adb46d6476f48a4068e5790502586051045d0d8916ded18"
+    },
+    "brain6_native_m10_active_persistence/runtime/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m10_active_persistence/runtime/scaled_run.py": {
+      "bytes": 3863,
+      "sha256": "c9eb9d865c47e1e2de4cf2412f31eb8a8275c4c2c9b3989485f65fc901cabd49"
+    },
+    "brain6_native_m10_active_persistence/runtime/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m10_active_persistence/runtime/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m10_active_persistence/runtime/spent_clearance.py": {
+      "bytes": 3203,
+      "sha256": "87c9b08b05240a25f1495e879396f556415eb9c5cccd47d98ae96e640379b2e1"
+    },
+    "brain6_native_m10_active_persistence/runtime/test_m10.py": {
+      "bytes": 5361,
+      "sha256": "1f02ea438be60505b20c8255f8cc7dbb9dabd85a2b673de0aa473ffa6c3ebed9"
+    },
+    "brain6_native_m10_active_persistence/runtime/test_m9_integrated.py": {
+      "bytes": 9147,
+      "sha256": "5d50291c45e9591a0e40d7f27932120d6b43e3d3be445bf38915bb5676a5e300"
+    },
+    "brain6_native_m10_active_persistence/runtime/tissue_native.py": {
+      "bytes": 7626,
+      "sha256": "7bf35b7252f09a27d996a57ea208c57547cb0930e829fd4d01e45431b348f189"
+    },
+    "brain6_native_m10_active_persistence/runtime/transport_episodes.py": {
+      "bytes": 8717,
+      "sha256": "c2d73c05281dc000b6ab4dd82b8ea890b0f0fb4dabccd9a1f890afb913a8ef22"
+    },
+    "brain6_native_m10_active_persistence/runtime/waste_clearance.py": {
+      "bytes": 8252,
+      "sha256": "74d30d0a9889396c7102dce6d89473c762fc21891b37be14af2e8a0a07b0a971"
+    },
+    "brain6_native_m10_active_persistence/test_active_checkpoint.py": {
+      "bytes": 18357,
+      "sha256": "a2167f8066705a2d080abadb336a3a5d92ff78714844287ea361bffb35c8627f"
+    },
+    "brain6_native_m10_active_persistence/verification_summary.txt": {
+      "bytes": 479,
+      "sha256": "2dd13b378077bbf1f9fb7c6c2ca2845e78f4127a907d19102737968fb305b338"
+    },
+    "brain6_native_m10_oxidant_circulation/M10_SHA256.txt": {
+      "bytes": 732,
+      "sha256": "e2d7f6a2a62c82df832458b2cc0f5e04eeb73d734c4bdadca8547ff0716dcae1"
+    },
+    "brain6_native_m10_oxidant_circulation/README.md": {
+      "bytes": 5892,
+      "sha256": "583110425d95f0d163d422168c453c9864550ddc06450f7eb8c9b48e062716e7"
+    },
+    "brain6_native_m10_oxidant_circulation/README_M10.md": {
+      "bytes": 4215,
+      "sha256": "2b46b870ed66729aa442920f14aa13ab8ccd276fa8d810dd57859c8b27699209"
+    },
+    "brain6_native_m10_oxidant_circulation/acquisition_trial.py": {
+      "bytes": 3564,
+      "sha256": "99f0e42fdce979342dcf695e5f0209e1ad12c9e675caf15b2e9ee2ee67bfdd9c"
+    },
+    "brain6_native_m10_oxidant_circulation/autonomous_signals.py": {
+      "bytes": 4252,
+      "sha256": "112e809b80ed636321d01d05e35d1e20def9ce1e6a2c5b605e18f22dde925c35"
+    },
+    "brain6_native_m10_oxidant_circulation/birth_guard.py": {
+      "bytes": 2476,
+      "sha256": "e0fa770676c833b8cbaa122170fbb795c20c807b633e5579f52e0786bec6e3f9"
+    },
+    "brain6_native_m10_oxidant_circulation/cached_communication.py": {
+      "bytes": 1096,
+      "sha256": "28b960c8ab378d060cfa39809fea45c89c775be2d9fc487406ebcb32fbea8bd8"
+    },
+    "brain6_native_m10_oxidant_circulation/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m10_oxidant_circulation/communication.py": {
+      "bytes": 8078,
+      "sha256": "f98f9217477bb9172cedc1c60b8626cd1934f90afcd1c5b536637056448256e7"
+    },
+    "brain6_native_m10_oxidant_circulation/digestion.py": {
+      "bytes": 12835,
+      "sha256": "e1c8f7e916087d93a427fcfb14653b393a58721065c0fc257c9a8b933500cf04"
+    },
+    "brain6_native_m10_oxidant_circulation/digestion_episodes.py": {
+      "bytes": 11256,
+      "sha256": "4d1348b7b0df446c1412fe853841bf9acdb852626d377fec0f3c66f856e6757d"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m10_oxidant_circulation/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m10_oxidant_circulation/embodied.py": {
+      "bytes": 7189,
+      "sha256": "50beb78334e4f5a8626c468fbd1a90e2733db964bf9baddfcd470a62d0591c22"
+    },
+    "brain6_native_m10_oxidant_circulation/endogenous_history.py": {
+      "bytes": 2724,
+      "sha256": "434930720668eabb6badb61be4d1f8f568af149c3df72b611f5966c09b295af0"
+    },
+    "brain6_native_m10_oxidant_circulation/episodic_history.py": {
+      "bytes": 7288,
+      "sha256": "ef7de0275c7fa386f69825c6d90169f101065f6bd74ced3d8d72104af3da0c56"
+    },
+    "brain6_native_m10_oxidant_circulation/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m10_oxidant_circulation/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m10_oxidant_circulation/foundation.py": {
+      "bytes": 20668,
+      "sha256": "713d2ba769028da2aea48fe4aefea7154e6cc6f5d90a1687b509e5bd205533a5"
+    },
+    "brain6_native_m10_oxidant_circulation/fuel_adaptation.py": {
+      "bytes": 3994,
+      "sha256": "cda8db09078b84bc20e863dc34bffdf111f1dd494021e20be945e798329f867d"
+    },
+    "brain6_native_m10_oxidant_circulation/group_motion.py": {
+      "bytes": 9143,
+      "sha256": "f4762983c7f41a13413fcd95dab285943b8138b0be82c6adfeafcd84aece9dbf"
+    },
+    "brain6_native_m10_oxidant_circulation/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m10_oxidant_circulation/interoceptive_choice.py": {
+      "bytes": 4948,
+      "sha256": "68f21bd44dea49aefe05e9cb5d3e985685e3b15f4651dd60c643b2ab3de8ae77"
+    },
+    "brain6_native_m10_oxidant_circulation/m10_integrated.py": {
+      "bytes": 2356,
+      "sha256": "101c05a3a77647af509ce742ab8aeac27493cbba6abb99483080b14d678c7885"
+    },
+    "brain6_native_m10_oxidant_circulation/m10_tests.log": {
+      "bytes": 3660,
+      "sha256": "ae745fd22d6f029cfda71ec65df764b9f78bf159a18db2f45772f06c94493d0e"
+    },
+    "brain6_native_m10_oxidant_circulation/m4_integrated.py": {
+      "bytes": 4470,
+      "sha256": "fe5dab547275b2ac28adde6b7bd8acdeed02c8a9e14fc31bf73fe39db735a55d"
+    },
+    "brain6_native_m10_oxidant_circulation/m5_integrated.py": {
+      "bytes": 6864,
+      "sha256": "cb5730436ae01ea6303e7b72998a6d462261f78fb3707724661de13902f63fb2"
+    },
+    "brain6_native_m10_oxidant_circulation/m6_integrated.py": {
+      "bytes": 6966,
+      "sha256": "6a537f32894ef452e34dfdc9b195c358b303a71b84b04c24d5b6961015a97047"
+    },
+    "brain6_native_m10_oxidant_circulation/m7_integrated.py": {
+      "bytes": 6536,
+      "sha256": "b6bc5c6178096c820c5fa98bcf02571fa8c646088adf91b6f11b99361050b001"
+    },
+    "brain6_native_m10_oxidant_circulation/m8_integrated.py": {
+      "bytes": 2466,
+      "sha256": "9380aff306201258bc88c71401a29c190a89440b90d5aa39511fa358b14a2690"
+    },
+    "brain6_native_m10_oxidant_circulation/m9_integrated.py": {
+      "bytes": 4662,
+      "sha256": "67fbc83def731b22435d41237ce34a87387545e986838cf99b76019189ac20c8"
+    },
+    "brain6_native_m10_oxidant_circulation/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m10_oxidant_circulation/motion_outcomes.py": {
+      "bytes": 3991,
+      "sha256": "baf4fa5694e0be3019068953ffb6b10e9419456b2adc6371fd13248443186473"
+    },
+    "brain6_native_m10_oxidant_circulation/native_history.py": {
+      "bytes": 8444,
+      "sha256": "59ca5b17884530c8c61af3e71eaf3fa9f76695265163cba3d46f6f3eb070457a"
+    },
+    "brain6_native_m10_oxidant_circulation/native_motion.py": {
+      "bytes": 5021,
+      "sha256": "49717b9f9b1c5516c46fd9bfc93babcee7fcf1a7824f7b7c307532f8cb921f1b"
+    },
+    "brain6_native_m10_oxidant_circulation/nutrient_transport.py": {
+      "bytes": 6673,
+      "sha256": "ad491ba4467b4244caf6ead02ed1f3747aede2df6cdb69ee8c4915897061c178"
+    },
+    "brain6_native_m10_oxidant_circulation/outcome_history.py": {
+      "bytes": 5026,
+      "sha256": "8a28a01f5aafaab5fed580ed2064fcfbba87030f4e19b4e62bbea9b6b8249342"
+    },
+    "brain6_native_m10_oxidant_circulation/oxidant_transport.py": {
+      "bytes": 6682,
+      "sha256": "391b4be66b7b847ffa67644f992ac93844371e3bebc56426129cda1c63233d1f"
+    },
+    "brain6_native_m10_oxidant_circulation/respiration.py": {
+      "bytes": 7844,
+      "sha256": "60089ac60ab7b5f13adb46d6476f48a4068e5790502586051045d0d8916ded18"
+    },
+    "brain6_native_m10_oxidant_circulation/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m10_oxidant_circulation/scaled_run.py": {
+      "bytes": 3863,
+      "sha256": "c9eb9d865c47e1e2de4cf2412f31eb8a8275c4c2c9b3989485f65fc901cabd49"
+    },
+    "brain6_native_m10_oxidant_circulation/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m10_oxidant_circulation/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m10_oxidant_circulation/spent_clearance.py": {
+      "bytes": 3203,
+      "sha256": "87c9b08b05240a25f1495e879396f556415eb9c5cccd47d98ae96e640379b2e1"
+    },
+    "brain6_native_m10_oxidant_circulation/test_m10.py": {
+      "bytes": 5361,
+      "sha256": "1f02ea438be60505b20c8255f8cc7dbb9dabd85a2b673de0aa473ffa6c3ebed9"
+    },
+    "brain6_native_m10_oxidant_circulation/test_m9_integrated.py": {
+      "bytes": 9147,
+      "sha256": "5d50291c45e9591a0e40d7f27932120d6b43e3d3be445bf38915bb5676a5e300"
+    },
+    "brain6_native_m10_oxidant_circulation/tissue_native.py": {
+      "bytes": 7626,
+      "sha256": "7bf35b7252f09a27d996a57ea208c57547cb0930e829fd4d01e45431b348f189"
+    },
+    "brain6_native_m10_oxidant_circulation/transport_episodes.py": {
+      "bytes": 8717,
+      "sha256": "c2d73c05281dc000b6ab4dd82b8ea890b0f0fb4dabccd9a1f890afb913a8ef22"
+    },
+    "brain6_native_m10_oxidant_circulation/waste_clearance.py": {
+      "bytes": 8252,
+      "sha256": "74d30d0a9889396c7102dce6d89473c762fc21891b37be14af2e8a0a07b0a971"
+    },
+    "brain6_native_m11_active_persistence/README.md": {
+      "bytes": 2360,
+      "sha256": "fd914c3b84fcb5908e4064f49356e7c6ac8907f3c1bac01bbc48b8414696f023"
+    },
+    "brain6_native_m11_active_persistence/active_checkpoint.py": {
+      "bytes": 29793,
+      "sha256": "3897a258042c265425d3811d9bd2d5107eea62dc4d398ff2e22ebe519784aa5e"
+    },
+    "brain6_native_m11_active_persistence/active_checkpoint_tests.log": {
+      "bytes": 3478,
+      "sha256": "a01686a1dc04b8fb8ea62a1141563e54787f2f9587ccab4884aa59d1eba11347"
+    },
+    "brain6_native_m11_active_persistence/export_replay.py": {
+      "bytes": 9651,
+      "sha256": "f0bbcd4483257d67e3269217c8df915fa9c1a93db7f18c065343af2805331672"
+    },
+    "brain6_native_m11_active_persistence/runtime/acquisition_trial.py": {
+      "bytes": 3564,
+      "sha256": "99f0e42fdce979342dcf695e5f0209e1ad12c9e675caf15b2e9ee2ee67bfdd9c"
+    },
+    "brain6_native_m11_active_persistence/runtime/autonomous_signals.py": {
+      "bytes": 4252,
+      "sha256": "112e809b80ed636321d01d05e35d1e20def9ce1e6a2c5b605e18f22dde925c35"
+    },
+    "brain6_native_m11_active_persistence/runtime/birth_guard.py": {
+      "bytes": 2476,
+      "sha256": "e0fa770676c833b8cbaa122170fbb795c20c807b633e5579f52e0786bec6e3f9"
+    },
+    "brain6_native_m11_active_persistence/runtime/cached_communication.py": {
+      "bytes": 1096,
+      "sha256": "28b960c8ab378d060cfa39809fea45c89c775be2d9fc487406ebcb32fbea8bd8"
+    },
+    "brain6_native_m11_active_persistence/runtime/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m11_active_persistence/runtime/communication.py": {
+      "bytes": 8078,
+      "sha256": "f98f9217477bb9172cedc1c60b8626cd1934f90afcd1c5b536637056448256e7"
+    },
+    "brain6_native_m11_active_persistence/runtime/differentiated_transport.py": {
+      "bytes": 4302,
+      "sha256": "debaa48c5bd2285db4c431715cdd1fcc6c5ad658bd6898adb7c705e9eecafd28"
+    },
+    "brain6_native_m11_active_persistence/runtime/digestion.py": {
+      "bytes": 12835,
+      "sha256": "e1c8f7e916087d93a427fcfb14653b393a58721065c0fc257c9a8b933500cf04"
+    },
+    "brain6_native_m11_active_persistence/runtime/digestion_episodes.py": {
+      "bytes": 11256,
+      "sha256": "4d1348b7b0df446c1412fe853841bf9acdb852626d377fec0f3c66f856e6757d"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m11_active_persistence/runtime/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m11_active_persistence/runtime/embodied.py": {
+      "bytes": 7189,
+      "sha256": "50beb78334e4f5a8626c468fbd1a90e2733db964bf9baddfcd470a62d0591c22"
+    },
+    "brain6_native_m11_active_persistence/runtime/endogenous_history.py": {
+      "bytes": 2724,
+      "sha256": "434930720668eabb6badb61be4d1f8f568af149c3df72b611f5966c09b295af0"
+    },
+    "brain6_native_m11_active_persistence/runtime/episodic_history.py": {
+      "bytes": 7288,
+      "sha256": "ef7de0275c7fa386f69825c6d90169f101065f6bd74ced3d8d72104af3da0c56"
+    },
+    "brain6_native_m11_active_persistence/runtime/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m11_active_persistence/runtime/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m11_active_persistence/runtime/foundation.py": {
+      "bytes": 20668,
+      "sha256": "713d2ba769028da2aea48fe4aefea7154e6cc6f5d90a1687b509e5bd205533a5"
+    },
+    "brain6_native_m11_active_persistence/runtime/fuel_adaptation.py": {
+      "bytes": 3994,
+      "sha256": "cda8db09078b84bc20e863dc34bffdf111f1dd494021e20be945e798329f867d"
+    },
+    "brain6_native_m11_active_persistence/runtime/group_motion.py": {
+      "bytes": 9143,
+      "sha256": "f4762983c7f41a13413fcd95dab285943b8138b0be82c6adfeafcd84aece9dbf"
+    },
+    "brain6_native_m11_active_persistence/runtime/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m11_active_persistence/runtime/interoceptive_choice.py": {
+      "bytes": 4948,
+      "sha256": "68f21bd44dea49aefe05e9cb5d3e985685e3b15f4651dd60c643b2ab3de8ae77"
+    },
+    "brain6_native_m11_active_persistence/runtime/m10_integrated.py": {
+      "bytes": 2356,
+      "sha256": "101c05a3a77647af509ce742ab8aeac27493cbba6abb99483080b14d678c7885"
+    },
+    "brain6_native_m11_active_persistence/runtime/m11_integrated.py": {
+      "bytes": 592,
+      "sha256": "3e60a1edcd4e7f8a765890a9fcea9bf5aba19cdcc07131d67f57cb42ee555526"
+    },
+    "brain6_native_m11_active_persistence/runtime/m4_integrated.py": {
+      "bytes": 4470,
+      "sha256": "fe5dab547275b2ac28adde6b7bd8acdeed02c8a9e14fc31bf73fe39db735a55d"
+    },
+    "brain6_native_m11_active_persistence/runtime/m5_integrated.py": {
+      "bytes": 6864,
+      "sha256": "cb5730436ae01ea6303e7b72998a6d462261f78fb3707724661de13902f63fb2"
+    },
+    "brain6_native_m11_active_persistence/runtime/m6_integrated.py": {
+      "bytes": 6966,
+      "sha256": "6a537f32894ef452e34dfdc9b195c358b303a71b84b04c24d5b6961015a97047"
+    },
+    "brain6_native_m11_active_persistence/runtime/m7_integrated.py": {
+      "bytes": 6536,
+      "sha256": "b6bc5c6178096c820c5fa98bcf02571fa8c646088adf91b6f11b99361050b001"
+    },
+    "brain6_native_m11_active_persistence/runtime/m8_integrated.py": {
+      "bytes": 2466,
+      "sha256": "9380aff306201258bc88c71401a29c190a89440b90d5aa39511fa358b14a2690"
+    },
+    "brain6_native_m11_active_persistence/runtime/m9_integrated.py": {
+      "bytes": 4662,
+      "sha256": "67fbc83def731b22435d41237ce34a87387545e986838cf99b76019189ac20c8"
+    },
+    "brain6_native_m11_active_persistence/runtime/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m11_active_persistence/runtime/motion_outcomes.py": {
+      "bytes": 3991,
+      "sha256": "baf4fa5694e0be3019068953ffb6b10e9419456b2adc6371fd13248443186473"
+    },
+    "brain6_native_m11_active_persistence/runtime/native_history.py": {
+      "bytes": 8444,
+      "sha256": "59ca5b17884530c8c61af3e71eaf3fa9f76695265163cba3d46f6f3eb070457a"
+    },
+    "brain6_native_m11_active_persistence/runtime/native_motion.py": {
+      "bytes": 5021,
+      "sha256": "49717b9f9b1c5516c46fd9bfc93babcee7fcf1a7824f7b7c307532f8cb921f1b"
+    },
+    "brain6_native_m11_active_persistence/runtime/nutrient_transport.py": {
+      "bytes": 6673,
+      "sha256": "ad491ba4467b4244caf6ead02ed1f3747aede2df6cdb69ee8c4915897061c178"
+    },
+    "brain6_native_m11_active_persistence/runtime/outcome_history.py": {
+      "bytes": 5026,
+      "sha256": "8a28a01f5aafaab5fed580ed2064fcfbba87030f4e19b4e62bbea9b6b8249342"
+    },
+    "brain6_native_m11_active_persistence/runtime/oxidant_transport.py": {
+      "bytes": 6760,
+      "sha256": "5983c79bf8ec042b4ebe0bd6a86ff789b3db4f25f839754ed68d86f54f8a9a30"
+    },
+    "brain6_native_m11_active_persistence/runtime/respiration.py": {
+      "bytes": 7844,
+      "sha256": "60089ac60ab7b5f13adb46d6476f48a4068e5790502586051045d0d8916ded18"
+    },
+    "brain6_native_m11_active_persistence/runtime/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m11_active_persistence/runtime/scaled_run.py": {
+      "bytes": 3863,
+      "sha256": "c9eb9d865c47e1e2de4cf2412f31eb8a8275c4c2c9b3989485f65fc901cabd49"
+    },
+    "brain6_native_m11_active_persistence/runtime/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m11_active_persistence/runtime/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m11_active_persistence/runtime/spent_clearance.py": {
+      "bytes": 3203,
+      "sha256": "87c9b08b05240a25f1495e879396f556415eb9c5cccd47d98ae96e640379b2e1"
+    },
+    "brain6_native_m11_active_persistence/runtime/test_m10.py": {
+      "bytes": 5361,
+      "sha256": "1f02ea438be60505b20c8255f8cc7dbb9dabd85a2b673de0aa473ffa6c3ebed9"
+    },
+    "brain6_native_m11_active_persistence/runtime/test_m11.py": {
+      "bytes": 6301,
+      "sha256": "1504f3d24ae15adf909f97001bda2ce62760904878faf2087e264ae6210e2fa9"
+    },
+    "brain6_native_m11_active_persistence/runtime/test_m9_integrated.py": {
+      "bytes": 9147,
+      "sha256": "5d50291c45e9591a0e40d7f27932120d6b43e3d3be445bf38915bb5676a5e300"
+    },
+    "brain6_native_m11_active_persistence/runtime/tissue_native.py": {
+      "bytes": 7626,
+      "sha256": "7bf35b7252f09a27d996a57ea208c57547cb0930e829fd4d01e45431b348f189"
+    },
+    "brain6_native_m11_active_persistence/runtime/transport_episodes.py": {
+      "bytes": 8717,
+      "sha256": "c2d73c05281dc000b6ab4dd82b8ea890b0f0fb4dabccd9a1f890afb913a8ef22"
+    },
+    "brain6_native_m11_active_persistence/runtime/waste_clearance.py": {
+      "bytes": 8252,
+      "sha256": "74d30d0a9889396c7102dce6d89473c762fc21891b37be14af2e8a0a07b0a971"
+    },
+    "brain6_native_m11_active_persistence/test_active_checkpoint.py": {
+      "bytes": 20299,
+      "sha256": "d093ece0391d7668f6454bb7e87fafc5afd9749f761dd3008cfaa330aee28053"
+    },
+    "brain6_native_m11_transport_differentiation/M11_SHA256.txt": {
+      "bytes": 670,
+      "sha256": "d24e3c6ca25e495c165dd45b5b7290680f8a26c0c7d9bf7b6095060febad1139"
+    },
+    "brain6_native_m11_transport_differentiation/README.md": {
+      "bytes": 5892,
+      "sha256": "583110425d95f0d163d422168c453c9864550ddc06450f7eb8c9b48e062716e7"
+    },
+    "brain6_native_m11_transport_differentiation/README_M11.md": {
+      "bytes": 3399,
+      "sha256": "17115f79b08741a27d1bbea15770b0d15480026d3c72cecd14bef047a2e7faab"
+    },
+    "brain6_native_m11_transport_differentiation/acquisition_trial.py": {
+      "bytes": 3564,
+      "sha256": "99f0e42fdce979342dcf695e5f0209e1ad12c9e675caf15b2e9ee2ee67bfdd9c"
+    },
+    "brain6_native_m11_transport_differentiation/autonomous_signals.py": {
+      "bytes": 4252,
+      "sha256": "112e809b80ed636321d01d05e35d1e20def9ce1e6a2c5b605e18f22dde925c35"
+    },
+    "brain6_native_m11_transport_differentiation/birth_guard.py": {
+      "bytes": 2476,
+      "sha256": "e0fa770676c833b8cbaa122170fbb795c20c807b633e5579f52e0786bec6e3f9"
+    },
+    "brain6_native_m11_transport_differentiation/cached_communication.py": {
+      "bytes": 1096,
+      "sha256": "28b960c8ab378d060cfa39809fea45c89c775be2d9fc487406ebcb32fbea8bd8"
+    },
+    "brain6_native_m11_transport_differentiation/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m11_transport_differentiation/communication.py": {
+      "bytes": 8078,
+      "sha256": "f98f9217477bb9172cedc1c60b8626cd1934f90afcd1c5b536637056448256e7"
+    },
+    "brain6_native_m11_transport_differentiation/differentiated_transport.py": {
+      "bytes": 4302,
+      "sha256": "debaa48c5bd2285db4c431715cdd1fcc6c5ad658bd6898adb7c705e9eecafd28"
+    },
+    "brain6_native_m11_transport_differentiation/digestion.py": {
+      "bytes": 12835,
+      "sha256": "e1c8f7e916087d93a427fcfb14653b393a58721065c0fc257c9a8b933500cf04"
+    },
+    "brain6_native_m11_transport_differentiation/digestion_episodes.py": {
+      "bytes": 11256,
+      "sha256": "4d1348b7b0df446c1412fe853841bf9acdb852626d377fec0f3c66f856e6757d"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m11_transport_differentiation/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m11_transport_differentiation/embodied.py": {
+      "bytes": 7189,
+      "sha256": "50beb78334e4f5a8626c468fbd1a90e2733db964bf9baddfcd470a62d0591c22"
+    },
+    "brain6_native_m11_transport_differentiation/endogenous_history.py": {
+      "bytes": 2724,
+      "sha256": "434930720668eabb6badb61be4d1f8f568af149c3df72b611f5966c09b295af0"
+    },
+    "brain6_native_m11_transport_differentiation/episodic_history.py": {
+      "bytes": 7288,
+      "sha256": "ef7de0275c7fa386f69825c6d90169f101065f6bd74ced3d8d72104af3da0c56"
+    },
+    "brain6_native_m11_transport_differentiation/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m11_transport_differentiation/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m11_transport_differentiation/foundation.py": {
+      "bytes": 20668,
+      "sha256": "713d2ba769028da2aea48fe4aefea7154e6cc6f5d90a1687b509e5bd205533a5"
+    },
+    "brain6_native_m11_transport_differentiation/fuel_adaptation.py": {
+      "bytes": 3994,
+      "sha256": "cda8db09078b84bc20e863dc34bffdf111f1dd494021e20be945e798329f867d"
+    },
+    "brain6_native_m11_transport_differentiation/group_motion.py": {
+      "bytes": 9143,
+      "sha256": "f4762983c7f41a13413fcd95dab285943b8138b0be82c6adfeafcd84aece9dbf"
+    },
+    "brain6_native_m11_transport_differentiation/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m11_transport_differentiation/interoceptive_choice.py": {
+      "bytes": 4948,
+      "sha256": "68f21bd44dea49aefe05e9cb5d3e985685e3b15f4651dd60c643b2ab3de8ae77"
+    },
+    "brain6_native_m11_transport_differentiation/m10_integrated.py": {
+      "bytes": 2356,
+      "sha256": "101c05a3a77647af509ce742ab8aeac27493cbba6abb99483080b14d678c7885"
+    },
+    "brain6_native_m11_transport_differentiation/m11_final_tests.log": {
+      "bytes": 1243,
+      "sha256": "4e02b918d9ff1e84961eaa54a942082ec47d2049a31d14d657c02c3ff2129859"
+    },
+    "brain6_native_m11_transport_differentiation/m11_integrated.py": {
+      "bytes": 592,
+      "sha256": "3e60a1edcd4e7f8a765890a9fcea9bf5aba19cdcc07131d67f57cb42ee555526"
+    },
+    "brain6_native_m11_transport_differentiation/m4_integrated.py": {
+      "bytes": 4470,
+      "sha256": "fe5dab547275b2ac28adde6b7bd8acdeed02c8a9e14fc31bf73fe39db735a55d"
+    },
+    "brain6_native_m11_transport_differentiation/m5_integrated.py": {
+      "bytes": 6864,
+      "sha256": "cb5730436ae01ea6303e7b72998a6d462261f78fb3707724661de13902f63fb2"
+    },
+    "brain6_native_m11_transport_differentiation/m6_integrated.py": {
+      "bytes": 6966,
+      "sha256": "6a537f32894ef452e34dfdc9b195c358b303a71b84b04c24d5b6961015a97047"
+    },
+    "brain6_native_m11_transport_differentiation/m7_integrated.py": {
+      "bytes": 6536,
+      "sha256": "b6bc5c6178096c820c5fa98bcf02571fa8c646088adf91b6f11b99361050b001"
+    },
+    "brain6_native_m11_transport_differentiation/m8_integrated.py": {
+      "bytes": 2466,
+      "sha256": "9380aff306201258bc88c71401a29c190a89440b90d5aa39511fa358b14a2690"
+    },
+    "brain6_native_m11_transport_differentiation/m9_integrated.py": {
+      "bytes": 4662,
+      "sha256": "67fbc83def731b22435d41237ce34a87387545e986838cf99b76019189ac20c8"
+    },
+    "brain6_native_m11_transport_differentiation/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m11_transport_differentiation/motion_outcomes.py": {
+      "bytes": 3991,
+      "sha256": "baf4fa5694e0be3019068953ffb6b10e9419456b2adc6371fd13248443186473"
+    },
+    "brain6_native_m11_transport_differentiation/native_history.py": {
+      "bytes": 8444,
+      "sha256": "59ca5b17884530c8c61af3e71eaf3fa9f76695265163cba3d46f6f3eb070457a"
+    },
+    "brain6_native_m11_transport_differentiation/native_motion.py": {
+      "bytes": 5021,
+      "sha256": "49717b9f9b1c5516c46fd9bfc93babcee7fcf1a7824f7b7c307532f8cb921f1b"
+    },
+    "brain6_native_m11_transport_differentiation/nutrient_transport.py": {
+      "bytes": 6673,
+      "sha256": "ad491ba4467b4244caf6ead02ed1f3747aede2df6cdb69ee8c4915897061c178"
+    },
+    "brain6_native_m11_transport_differentiation/outcome_history.py": {
+      "bytes": 5026,
+      "sha256": "8a28a01f5aafaab5fed580ed2064fcfbba87030f4e19b4e62bbea9b6b8249342"
+    },
+    "brain6_native_m11_transport_differentiation/oxidant_transport.py": {
+      "bytes": 6760,
+      "sha256": "5983c79bf8ec042b4ebe0bd6a86ff789b3db4f25f839754ed68d86f54f8a9a30"
+    },
+    "brain6_native_m11_transport_differentiation/respiration.py": {
+      "bytes": 7844,
+      "sha256": "60089ac60ab7b5f13adb46d6476f48a4068e5790502586051045d0d8916ded18"
+    },
+    "brain6_native_m11_transport_differentiation/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m11_transport_differentiation/scaled_run.py": {
+      "bytes": 3863,
+      "sha256": "c9eb9d865c47e1e2de4cf2412f31eb8a8275c4c2c9b3989485f65fc901cabd49"
+    },
+    "brain6_native_m11_transport_differentiation/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m11_transport_differentiation/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m11_transport_differentiation/spent_clearance.py": {
+      "bytes": 3203,
+      "sha256": "87c9b08b05240a25f1495e879396f556415eb9c5cccd47d98ae96e640379b2e1"
+    },
+    "brain6_native_m11_transport_differentiation/test_m10.py": {
+      "bytes": 5361,
+      "sha256": "1f02ea438be60505b20c8255f8cc7dbb9dabd85a2b673de0aa473ffa6c3ebed9"
+    },
+    "brain6_native_m11_transport_differentiation/test_m11.py": {
+      "bytes": 6301,
+      "sha256": "1504f3d24ae15adf909f97001bda2ce62760904878faf2087e264ae6210e2fa9"
+    },
+    "brain6_native_m11_transport_differentiation/test_m9_integrated.py": {
+      "bytes": 9147,
+      "sha256": "5d50291c45e9591a0e40d7f27932120d6b43e3d3be445bf38915bb5676a5e300"
+    },
+    "brain6_native_m11_transport_differentiation/tissue_native.py": {
+      "bytes": 7626,
+      "sha256": "7bf35b7252f09a27d996a57ea208c57547cb0930e829fd4d01e45431b348f189"
+    },
+    "brain6_native_m11_transport_differentiation/transport_episodes.py": {
+      "bytes": 8717,
+      "sha256": "c2d73c05281dc000b6ab4dd82b8ea890b0f0fb4dabccd9a1f890afb913a8ef22"
+    },
+    "brain6_native_m11_transport_differentiation/waste_clearance.py": {
+      "bytes": 8252,
+      "sha256": "74d30d0a9889396c7102dce6d89473c762fc21891b37be14af2e8a0a07b0a971"
+    },
+    "brain6_native_m11_x_memory/README.md": {
+      "bytes": 3356,
+      "sha256": "4d07a69649b98941c882ccd3f3394a5a93c51a40ea4df6ab768f1f2485ab64eb"
+    },
+    "brain6_native_m11_x_memory/test_x_memory.py": {
+      "bytes": 5229,
+      "sha256": "1d07a7b4b12ed08044c88585f8c4f1e848701b40b0da90f4e0b6aa00bbf03691"
+    },
+    "brain6_native_m11_x_memory/tests.log": {
+      "bytes": 1124,
+      "sha256": "ca47776751a365aba0991b441cf65db4c44bafc872ddbfddec16bac57bef7a01"
+    },
+    "brain6_native_m11_x_memory/x_episodes.py": {
+      "bytes": 15325,
+      "sha256": "e767abf2c448ae72de096638ab4b8dbbdd17c3324daa3dfe9a1652fc1b438eda"
+    },
+    "brain6_native_m11_x_memory/x_memory.py": {
+      "bytes": 2900,
+      "sha256": "4b4b9ce8cb9a0f28a7371fd637787eb968b733da00d781bc7e8435f5178c4873"
+    },
+    "brain6_native_m11_x_memory/x_memory_threshold.py": {
+      "bytes": 2842,
+      "sha256": "b0dc9f8b0fe2a52238b69698409d47f49123a0926c3b92c4d6b9743b610a6dfd"
+    },
+    "brain6_native_m11_x_memory_evaluation/evaluate.py": {
+      "bytes": 4689,
+      "sha256": "abf09a7963e00e35af6ee7c11153cce0cb42a6e6bbdb0b3ca8592853d37332e4"
+    },
+    "brain6_native_m11_x_memory_evaluation/evaluation.log": {
+      "bytes": 1181,
+      "sha256": "f4298405fc8116326008dbb90b2169e48108559867abdc5a1fa39e284a8e5635"
+    },
+    "brain6_native_m12_signal_differentiation/M12_SHA256.txt": {
+      "bytes": 664,
+      "sha256": "476228b77ec3a9daa45fac205bf0c5b2cb37c62f97c566418451828be1721e8b"
+    },
+    "brain6_native_m12_signal_differentiation/README.md": {
+      "bytes": 5892,
+      "sha256": "583110425d95f0d163d422168c453c9864550ddc06450f7eb8c9b48e062716e7"
+    },
+    "brain6_native_m12_signal_differentiation/README_M12.md": {
+      "bytes": 4039,
+      "sha256": "e87bdafc71269511d3ebc27bd409589ecd39b80b332cc69419ee242f77a415b5"
+    },
+    "brain6_native_m12_signal_differentiation/acquisition_trial.py": {
+      "bytes": 3564,
+      "sha256": "99f0e42fdce979342dcf695e5f0209e1ad12c9e675caf15b2e9ee2ee67bfdd9c"
+    },
+    "brain6_native_m12_signal_differentiation/autonomous_signals.py": {
+      "bytes": 4252,
+      "sha256": "112e809b80ed636321d01d05e35d1e20def9ce1e6a2c5b605e18f22dde925c35"
+    },
+    "brain6_native_m12_signal_differentiation/birth_guard.py": {
+      "bytes": 2476,
+      "sha256": "e0fa770676c833b8cbaa122170fbb795c20c807b633e5579f52e0786bec6e3f9"
+    },
+    "brain6_native_m12_signal_differentiation/cached_communication.py": {
+      "bytes": 1096,
+      "sha256": "28b960c8ab378d060cfa39809fea45c89c775be2d9fc487406ebcb32fbea8bd8"
+    },
+    "brain6_native_m12_signal_differentiation/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m12_signal_differentiation/communication.py": {
+      "bytes": 8163,
+      "sha256": "4ac9c292cd16c1540bc4d68eeaec100ff2d50aed01cf26bc4c0332d0b93dc6a9"
+    },
+    "brain6_native_m12_signal_differentiation/differentiated_signals.py": {
+      "bytes": 4300,
+      "sha256": "5e0f3a00f55215f9481ed2797c481183055113289542aef49d05e02db08eee48"
+    },
+    "brain6_native_m12_signal_differentiation/differentiated_transport.py": {
+      "bytes": 4302,
+      "sha256": "debaa48c5bd2285db4c431715cdd1fcc6c5ad658bd6898adb7c705e9eecafd28"
+    },
+    "brain6_native_m12_signal_differentiation/digestion.py": {
+      "bytes": 12835,
+      "sha256": "e1c8f7e916087d93a427fcfb14653b393a58721065c0fc257c9a8b933500cf04"
+    },
+    "brain6_native_m12_signal_differentiation/digestion_episodes.py": {
+      "bytes": 11256,
+      "sha256": "4d1348b7b0df446c1412fe853841bf9acdb852626d377fec0f3c66f856e6757d"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m12_signal_differentiation/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m12_signal_differentiation/embodied.py": {
+      "bytes": 7189,
+      "sha256": "50beb78334e4f5a8626c468fbd1a90e2733db964bf9baddfcd470a62d0591c22"
+    },
+    "brain6_native_m12_signal_differentiation/endogenous_history.py": {
+      "bytes": 2724,
+      "sha256": "434930720668eabb6badb61be4d1f8f568af149c3df72b611f5966c09b295af0"
+    },
+    "brain6_native_m12_signal_differentiation/episodic_history.py": {
+      "bytes": 7288,
+      "sha256": "ef7de0275c7fa386f69825c6d90169f101065f6bd74ced3d8d72104af3da0c56"
+    },
+    "brain6_native_m12_signal_differentiation/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m12_signal_differentiation/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m12_signal_differentiation/foundation.py": {
+      "bytes": 20668,
+      "sha256": "713d2ba769028da2aea48fe4aefea7154e6cc6f5d90a1687b509e5bd205533a5"
+    },
+    "brain6_native_m12_signal_differentiation/fuel_adaptation.py": {
+      "bytes": 3994,
+      "sha256": "cda8db09078b84bc20e863dc34bffdf111f1dd494021e20be945e798329f867d"
+    },
+    "brain6_native_m12_signal_differentiation/group_motion.py": {
+      "bytes": 9143,
+      "sha256": "f4762983c7f41a13413fcd95dab285943b8138b0be82c6adfeafcd84aece9dbf"
+    },
+    "brain6_native_m12_signal_differentiation/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m12_signal_differentiation/interoceptive_choice.py": {
+      "bytes": 4948,
+      "sha256": "68f21bd44dea49aefe05e9cb5d3e985685e3b15f4651dd60c643b2ab3de8ae77"
+    },
+    "brain6_native_m12_signal_differentiation/m10_integrated.py": {
+      "bytes": 2356,
+      "sha256": "101c05a3a77647af509ce742ab8aeac27493cbba6abb99483080b14d678c7885"
+    },
+    "brain6_native_m12_signal_differentiation/m11_integrated.py": {
+      "bytes": 592,
+      "sha256": "3e60a1edcd4e7f8a765890a9fcea9bf5aba19cdcc07131d67f57cb42ee555526"
+    },
+    "brain6_native_m12_signal_differentiation/m12_integrated.py": {
+      "bytes": 754,
+      "sha256": "3e6e5df995f021e82fdc87a8d24821e16184c8b7587ef5e1a78d871510e7d92a"
+    },
+    "brain6_native_m12_signal_differentiation/m12_tests.log": {
+      "bytes": 5820,
+      "sha256": "03bc1ab4bc78418b732be046745c8c0f00aac08cdbc8c4f71cf4dab11c754a9c"
+    },
+    "brain6_native_m12_signal_differentiation/m4_integrated.py": {
+      "bytes": 4470,
+      "sha256": "fe5dab547275b2ac28adde6b7bd8acdeed02c8a9e14fc31bf73fe39db735a55d"
+    },
+    "brain6_native_m12_signal_differentiation/m5_integrated.py": {
+      "bytes": 6864,
+      "sha256": "cb5730436ae01ea6303e7b72998a6d462261f78fb3707724661de13902f63fb2"
+    },
+    "brain6_native_m12_signal_differentiation/m6_integrated.py": {
+      "bytes": 6966,
+      "sha256": "6a537f32894ef452e34dfdc9b195c358b303a71b84b04c24d5b6961015a97047"
+    },
+    "brain6_native_m12_signal_differentiation/m7_integrated.py": {
+      "bytes": 6536,
+      "sha256": "b6bc5c6178096c820c5fa98bcf02571fa8c646088adf91b6f11b99361050b001"
+    },
+    "brain6_native_m12_signal_differentiation/m8_integrated.py": {
+      "bytes": 2466,
+      "sha256": "9380aff306201258bc88c71401a29c190a89440b90d5aa39511fa358b14a2690"
+    },
+    "brain6_native_m12_signal_differentiation/m9_integrated.py": {
+      "bytes": 4662,
+      "sha256": "67fbc83def731b22435d41237ce34a87387545e986838cf99b76019189ac20c8"
+    },
+    "brain6_native_m12_signal_differentiation/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m12_signal_differentiation/motion_outcomes.py": {
+      "bytes": 3991,
+      "sha256": "baf4fa5694e0be3019068953ffb6b10e9419456b2adc6371fd13248443186473"
+    },
+    "brain6_native_m12_signal_differentiation/native_history.py": {
+      "bytes": 8444,
+      "sha256": "59ca5b17884530c8c61af3e71eaf3fa9f76695265163cba3d46f6f3eb070457a"
+    },
+    "brain6_native_m12_signal_differentiation/native_motion.py": {
+      "bytes": 5021,
+      "sha256": "49717b9f9b1c5516c46fd9bfc93babcee7fcf1a7824f7b7c307532f8cb921f1b"
+    },
+    "brain6_native_m12_signal_differentiation/nutrient_transport.py": {
+      "bytes": 6673,
+      "sha256": "ad491ba4467b4244caf6ead02ed1f3747aede2df6cdb69ee8c4915897061c178"
+    },
+    "brain6_native_m12_signal_differentiation/outcome_history.py": {
+      "bytes": 5026,
+      "sha256": "8a28a01f5aafaab5fed580ed2064fcfbba87030f4e19b4e62bbea9b6b8249342"
+    },
+    "brain6_native_m12_signal_differentiation/oxidant_transport.py": {
+      "bytes": 6760,
+      "sha256": "5983c79bf8ec042b4ebe0bd6a86ff789b3db4f25f839754ed68d86f54f8a9a30"
+    },
+    "brain6_native_m12_signal_differentiation/respiration.py": {
+      "bytes": 7844,
+      "sha256": "60089ac60ab7b5f13adb46d6476f48a4068e5790502586051045d0d8916ded18"
+    },
+    "brain6_native_m12_signal_differentiation/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m12_signal_differentiation/scaled_run.py": {
+      "bytes": 3863,
+      "sha256": "c9eb9d865c47e1e2de4cf2412f31eb8a8275c4c2c9b3989485f65fc901cabd49"
+    },
+    "brain6_native_m12_signal_differentiation/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m12_signal_differentiation/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m12_signal_differentiation/spent_clearance.py": {
+      "bytes": 3203,
+      "sha256": "87c9b08b05240a25f1495e879396f556415eb9c5cccd47d98ae96e640379b2e1"
+    },
+    "brain6_native_m12_signal_differentiation/test_m10.py": {
+      "bytes": 5361,
+      "sha256": "1f02ea438be60505b20c8255f8cc7dbb9dabd85a2b673de0aa473ffa6c3ebed9"
+    },
+    "brain6_native_m12_signal_differentiation/test_m11.py": {
+      "bytes": 6301,
+      "sha256": "1504f3d24ae15adf909f97001bda2ce62760904878faf2087e264ae6210e2fa9"
+    },
+    "brain6_native_m12_signal_differentiation/test_m12.py": {
+      "bytes": 7412,
+      "sha256": "931b712df7802775bd7d271e5b9a01e727859c20b1aa3b68cc08b2b820103017"
+    },
+    "brain6_native_m12_signal_differentiation/test_m9_integrated.py": {
+      "bytes": 9147,
+      "sha256": "5d50291c45e9591a0e40d7f27932120d6b43e3d3be445bf38915bb5676a5e300"
+    },
+    "brain6_native_m12_signal_differentiation/tissue_native.py": {
+      "bytes": 7626,
+      "sha256": "7bf35b7252f09a27d996a57ea208c57547cb0930e829fd4d01e45431b348f189"
+    },
+    "brain6_native_m12_signal_differentiation/transport_episodes.py": {
+      "bytes": 8717,
+      "sha256": "c2d73c05281dc000b6ab4dd82b8ea890b0f0fb4dabccd9a1f890afb913a8ef22"
+    },
+    "brain6_native_m12_signal_differentiation/waste_clearance.py": {
+      "bytes": 8252,
+      "sha256": "74d30d0a9889396c7102dce6d89473c762fc21891b37be14af2e8a0a07b0a971"
+    },
+    "brain6_native_m13_motor_causality/M13_SHA256.txt": {
+      "bytes": 320,
+      "sha256": "d1dceecf09962b87e60a62278a78a013686556a575eb7eb0b8381beb31ae1d05"
+    },
+    "brain6_native_m13_motor_causality/README.md": {
+      "bytes": 5892,
+      "sha256": "583110425d95f0d163d422168c453c9864550ddc06450f7eb8c9b48e062716e7"
+    },
+    "brain6_native_m13_motor_causality/README_M13.md": {
+      "bytes": 3546,
+      "sha256": "26eb1b57fab923b6563f0ae1d76da18a8132e2918b69556135289abfbb105105"
+    },
+    "brain6_native_m13_motor_causality/acquisition_trial.py": {
+      "bytes": 3564,
+      "sha256": "99f0e42fdce979342dcf695e5f0209e1ad12c9e675caf15b2e9ee2ee67bfdd9c"
+    },
+    "brain6_native_m13_motor_causality/autonomous_signals.py": {
+      "bytes": 4252,
+      "sha256": "112e809b80ed636321d01d05e35d1e20def9ce1e6a2c5b605e18f22dde925c35"
+    },
+    "brain6_native_m13_motor_causality/birth_guard.py": {
+      "bytes": 2476,
+      "sha256": "e0fa770676c833b8cbaa122170fbb795c20c807b633e5579f52e0786bec6e3f9"
+    },
+    "brain6_native_m13_motor_causality/cached_communication.py": {
+      "bytes": 1096,
+      "sha256": "28b960c8ab378d060cfa39809fea45c89c775be2d9fc487406ebcb32fbea8bd8"
+    },
+    "brain6_native_m13_motor_causality/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m13_motor_causality/communication.py": {
+      "bytes": 8163,
+      "sha256": "4ac9c292cd16c1540bc4d68eeaec100ff2d50aed01cf26bc4c0332d0b93dc6a9"
+    },
+    "brain6_native_m13_motor_causality/differentiated_signals.py": {
+      "bytes": 4300,
+      "sha256": "5e0f3a00f55215f9481ed2797c481183055113289542aef49d05e02db08eee48"
+    },
+    "brain6_native_m13_motor_causality/differentiated_transport.py": {
+      "bytes": 4302,
+      "sha256": "debaa48c5bd2285db4c431715cdd1fcc6c5ad658bd6898adb7c705e9eecafd28"
+    },
+    "brain6_native_m13_motor_causality/digestion.py": {
+      "bytes": 12835,
+      "sha256": "e1c8f7e916087d93a427fcfb14653b393a58721065c0fc257c9a8b933500cf04"
+    },
+    "brain6_native_m13_motor_causality/digestion_episodes.py": {
+      "bytes": 11256,
+      "sha256": "4d1348b7b0df446c1412fe853841bf9acdb852626d377fec0f3c66f856e6757d"
+    },
+    "brain6_native_m13_motor_causality/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m13_motor_causality/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m13_motor_causality/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m13_motor_causality/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m13_motor_causality/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m13_motor_causality/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m13_motor_causality/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m13_motor_causality/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m13_motor_causality/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m13_motor_causality/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m13_motor_causality/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m13_motor_causality/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m13_motor_causality/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m13_motor_causality/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m13_motor_causality/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m13_motor_causality/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m13_motor_causality/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m13_motor_causality/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m13_motor_causality/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m13_motor_causality/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m13_motor_causality/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m13_motor_causality/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m13_motor_causality/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m13_motor_causality/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m13_motor_causality/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m13_motor_causality/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m13_motor_causality/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m13_motor_causality/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m13_motor_causality/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m13_motor_causality/embodied.py": {
+      "bytes": 7274,
+      "sha256": "594e3494f6909ad75f2063eda9cac6c9914cf8b9874b9163f5e89a21e0352ec2"
+    },
+    "brain6_native_m13_motor_causality/endogenous_history.py": {
+      "bytes": 2724,
+      "sha256": "434930720668eabb6badb61be4d1f8f568af149c3df72b611f5966c09b295af0"
+    },
+    "brain6_native_m13_motor_causality/episodic_history.py": {
+      "bytes": 7288,
+      "sha256": "ef7de0275c7fa386f69825c6d90169f101065f6bd74ced3d8d72104af3da0c56"
+    },
+    "brain6_native_m13_motor_causality/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m13_motor_causality/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m13_motor_causality/foundation.py": {
+      "bytes": 20668,
+      "sha256": "713d2ba769028da2aea48fe4aefea7154e6cc6f5d90a1687b509e5bd205533a5"
+    },
+    "brain6_native_m13_motor_causality/fuel_adaptation.py": {
+      "bytes": 3994,
+      "sha256": "cda8db09078b84bc20e863dc34bffdf111f1dd494021e20be945e798329f867d"
+    },
+    "brain6_native_m13_motor_causality/group_motion.py": {
+      "bytes": 9143,
+      "sha256": "f4762983c7f41a13413fcd95dab285943b8138b0be82c6adfeafcd84aece9dbf"
+    },
+    "brain6_native_m13_motor_causality/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m13_motor_causality/interoceptive_choice.py": {
+      "bytes": 4948,
+      "sha256": "68f21bd44dea49aefe05e9cb5d3e985685e3b15f4651dd60c643b2ab3de8ae77"
+    },
+    "brain6_native_m13_motor_causality/m10_integrated.py": {
+      "bytes": 2356,
+      "sha256": "101c05a3a77647af509ce742ab8aeac27493cbba6abb99483080b14d678c7885"
+    },
+    "brain6_native_m13_motor_causality/m11_integrated.py": {
+      "bytes": 592,
+      "sha256": "3e60a1edcd4e7f8a765890a9fcea9bf5aba19cdcc07131d67f57cb42ee555526"
+    },
+    "brain6_native_m13_motor_causality/m12_integrated.py": {
+      "bytes": 754,
+      "sha256": "3e6e5df995f021e82fdc87a8d24821e16184c8b7587ef5e1a78d871510e7d92a"
+    },
+    "brain6_native_m13_motor_causality/m13_integrated.py": {
+      "bytes": 1276,
+      "sha256": "b90b4755c8f067dc59e2b7ca622fe4aadcf31f220e7f2b3a2d8a48ab9e9a7ac5"
+    },
+    "brain6_native_m13_motor_causality/m13_tests.log": {
+      "bytes": 823,
+      "sha256": "ba438eb15c713353db206f87b5db174efebb64675c5ad28284863275b844c48f"
+    },
+    "brain6_native_m13_motor_causality/m4_integrated.py": {
+      "bytes": 4470,
+      "sha256": "fe5dab547275b2ac28adde6b7bd8acdeed02c8a9e14fc31bf73fe39db735a55d"
+    },
+    "brain6_native_m13_motor_causality/m5_integrated.py": {
+      "bytes": 6864,
+      "sha256": "cb5730436ae01ea6303e7b72998a6d462261f78fb3707724661de13902f63fb2"
+    },
+    "brain6_native_m13_motor_causality/m6_integrated.py": {
+      "bytes": 6966,
+      "sha256": "6a537f32894ef452e34dfdc9b195c358b303a71b84b04c24d5b6961015a97047"
+    },
+    "brain6_native_m13_motor_causality/m7_integrated.py": {
+      "bytes": 6536,
+      "sha256": "b6bc5c6178096c820c5fa98bcf02571fa8c646088adf91b6f11b99361050b001"
+    },
+    "brain6_native_m13_motor_causality/m8_integrated.py": {
+      "bytes": 2466,
+      "sha256": "9380aff306201258bc88c71401a29c190a89440b90d5aa39511fa358b14a2690"
+    },
+    "brain6_native_m13_motor_causality/m9_integrated.py": {
+      "bytes": 4662,
+      "sha256": "67fbc83def731b22435d41237ce34a87387545e986838cf99b76019189ac20c8"
+    },
+    "brain6_native_m13_motor_causality/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m13_motor_causality/motion_outcomes.py": {
+      "bytes": 3991,
+      "sha256": "baf4fa5694e0be3019068953ffb6b10e9419456b2adc6371fd13248443186473"
+    },
+    "brain6_native_m13_motor_causality/native_history.py": {
+      "bytes": 8444,
+      "sha256": "59ca5b17884530c8c61af3e71eaf3fa9f76695265163cba3d46f6f3eb070457a"
+    },
+    "brain6_native_m13_motor_causality/native_motion.py": {
+      "bytes": 5021,
+      "sha256": "49717b9f9b1c5516c46fd9bfc93babcee7fcf1a7824f7b7c307532f8cb921f1b"
+    },
+    "brain6_native_m13_motor_causality/nutrient_transport.py": {
+      "bytes": 6673,
+      "sha256": "ad491ba4467b4244caf6ead02ed1f3747aede2df6cdb69ee8c4915897061c178"
+    },
+    "brain6_native_m13_motor_causality/outcome_history.py": {
+      "bytes": 5026,
+      "sha256": "8a28a01f5aafaab5fed580ed2064fcfbba87030f4e19b4e62bbea9b6b8249342"
+    },
+    "brain6_native_m13_motor_causality/oxidant_transport.py": {
+      "bytes": 6760,
+      "sha256": "5983c79bf8ec042b4ebe0bd6a86ff789b3db4f25f839754ed68d86f54f8a9a30"
+    },
+    "brain6_native_m13_motor_causality/respiration.py": {
+      "bytes": 7844,
+      "sha256": "60089ac60ab7b5f13adb46d6476f48a4068e5790502586051045d0d8916ded18"
+    },
+    "brain6_native_m13_motor_causality/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m13_motor_causality/scaled_run.py": {
+      "bytes": 3863,
+      "sha256": "c9eb9d865c47e1e2de4cf2412f31eb8a8275c4c2c9b3989485f65fc901cabd49"
+    },
+    "brain6_native_m13_motor_causality/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m13_motor_causality/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m13_motor_causality/spent_clearance.py": {
+      "bytes": 3203,
+      "sha256": "87c9b08b05240a25f1495e879396f556415eb9c5cccd47d98ae96e640379b2e1"
+    },
+    "brain6_native_m13_motor_causality/test_m10.py": {
+      "bytes": 5361,
+      "sha256": "1f02ea438be60505b20c8255f8cc7dbb9dabd85a2b673de0aa473ffa6c3ebed9"
+    },
+    "brain6_native_m13_motor_causality/test_m11.py": {
+      "bytes": 6301,
+      "sha256": "1504f3d24ae15adf909f97001bda2ce62760904878faf2087e264ae6210e2fa9"
+    },
+    "brain6_native_m13_motor_causality/test_m12.py": {
+      "bytes": 7412,
+      "sha256": "931b712df7802775bd7d271e5b9a01e727859c20b1aa3b68cc08b2b820103017"
+    },
+    "brain6_native_m13_motor_causality/test_m13.py": {
+      "bytes": 6440,
+      "sha256": "98aef20a978cd7011196eb370b9dc6a5cb18445a1e1482b0c14b584515b7c237"
+    },
+    "brain6_native_m13_motor_causality/test_m9_integrated.py": {
+      "bytes": 9147,
+      "sha256": "5d50291c45e9591a0e40d7f27932120d6b43e3d3be445bf38915bb5676a5e300"
+    },
+    "brain6_native_m13_motor_causality/tissue_native.py": {
+      "bytes": 7626,
+      "sha256": "7bf35b7252f09a27d996a57ea208c57547cb0930e829fd4d01e45431b348f189"
+    },
+    "brain6_native_m13_motor_causality/transport_episodes.py": {
+      "bytes": 8717,
+      "sha256": "c2d73c05281dc000b6ab4dd82b8ea890b0f0fb4dabccd9a1f890afb913a8ef22"
+    },
+    "brain6_native_m13_motor_causality/waste_clearance.py": {
+      "bytes": 8252,
+      "sha256": "74d30d0a9889396c7102dce6d89473c762fc21891b37be14af2e8a0a07b0a971"
+    },
+    "brain6_native_m8_digestion_guarded/M8_SOURCE_IDENTITIES.json": {
+      "bytes": 1993,
+      "sha256": "40761455de862daef1be67a417b2a878b704b8db24bffdcdc5d4832b7491c149"
+    },
+    "brain6_native_m8_digestion_guarded/README.md": {
+      "bytes": 5472,
+      "sha256": "33bba8229289ceeb8fd16b4477585ed70d7d39e5876e3db349767f5a68176aa9"
+    },
+    "brain6_native_m8_digestion_guarded/README_GUARDED.md": {
+      "bytes": 2560,
+      "sha256": "c9c382b81a3ef851b448c62032042b9c7e0513c11da25e5af5934302d24e77d2"
+    },
+    "brain6_native_m8_digestion_guarded/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m8_digestion_guarded/digestion.py": {
+      "bytes": 12835,
+      "sha256": "e1c8f7e916087d93a427fcfb14653b393a58721065c0fc257c9a8b933500cf04"
+    },
+    "brain6_native_m8_digestion_guarded/digestion_tests.log": {
+      "bytes": 1323,
+      "sha256": "484c46f4460347998574fc67b7dca2d762433a0c7cc00f88c62aa101be16ffe4"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m8_digestion_guarded/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m8_digestion_guarded/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m8_digestion_guarded/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m8_digestion_guarded/foundation.py": {
+      "bytes": 20568,
+      "sha256": "dc55030ba35006cbbdc5e0687defd5ea9c1b642e462f63de867962b4f6889550"
+    },
+    "brain6_native_m8_digestion_guarded/guarded_tests.log": {
+      "bytes": 1669,
+      "sha256": "ca63282cb2939422fc98982b363fab9bbe63bfc41f78847039152308121b9395"
+    },
+    "brain6_native_m8_digestion_guarded/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m8_digestion_guarded/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m8_digestion_guarded/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m8_digestion_guarded/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m8_digestion_guarded/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m8_digestion_guarded/test_digestion.py": {
+      "bytes": 5780,
+      "sha256": "5ebf5be59cd638bb46967a6b2fcbab3f2f5be8aea6bad7a6d4925c0614f3581d"
+    },
+    "brain6_native_m8_digestion_guarded/test_digestion_guards.py": {
+      "bytes": 2809,
+      "sha256": "dbad48660766b714d9a0814141ce9948764718ca587798868178a8df9735f130"
+    },
+    "brain6_native_m8_integrated_guarded/README.md": {
+      "bytes": 4189,
+      "sha256": "a3be6edcb593f2528dd23871d84d2e7634514a3cdb0e6170684d23f9d03f4d7b"
+    },
+    "brain6_native_m8_integrated_guarded/README_GUARDED.md": {
+      "bytes": 2623,
+      "sha256": "df54dc4a0443a2d3e0ab0056f7a5401a6c31bb2e9238b3d0d638772f00dd0c06"
+    },
+    "brain6_native_m8_integrated_guarded/README_M8_INTEGRATED.md": {
+      "bytes": 3319,
+      "sha256": "cfd14efe83fd358c1a6ed24ad2399c30c34293c3e00e21157ed9f7bba884e0ec"
+    },
+    "brain6_native_m8_integrated_guarded/acquisition_trial.py": {
+      "bytes": 3564,
+      "sha256": "99f0e42fdce979342dcf695e5f0209e1ad12c9e675caf15b2e9ee2ee67bfdd9c"
+    },
+    "brain6_native_m8_integrated_guarded/autonomous_signals.py": {
+      "bytes": 4252,
+      "sha256": "112e809b80ed636321d01d05e35d1e20def9ce1e6a2c5b605e18f22dde925c35"
+    },
+    "brain6_native_m8_integrated_guarded/base_signature.log": {
+      "bytes": 71,
+      "sha256": "0cf24694a0ea08bea26ba0f59bde93f46766a8b092d996eb596941eb53626ca0"
+    },
+    "brain6_native_m8_integrated_guarded/cached_communication.py": {
+      "bytes": 1096,
+      "sha256": "28b960c8ab378d060cfa39809fea45c89c775be2d9fc487406ebcb32fbea8bd8"
+    },
+    "brain6_native_m8_integrated_guarded/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m8_integrated_guarded/communication.py": {
+      "bytes": 8078,
+      "sha256": "f98f9217477bb9172cedc1c60b8626cd1934f90afcd1c5b536637056448256e7"
+    },
+    "brain6_native_m8_integrated_guarded/digestion.py": {
+      "bytes": 12835,
+      "sha256": "e1c8f7e916087d93a427fcfb14653b393a58721065c0fc257c9a8b933500cf04"
+    },
+    "brain6_native_m8_integrated_guarded/digestion_episodes.py": {
+      "bytes": 9801,
+      "sha256": "cc2e1448c3ee004e49541d1e90f4c3aceddf49c9b6efa6556388b08bc06f83fb"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m8_integrated_guarded/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m8_integrated_guarded/embodied.py": {
+      "bytes": 6769,
+      "sha256": "dbc186efee4dde0be3b4746e0c961adaf9cd52e58b267b8511903b236daa9fc7"
+    },
+    "brain6_native_m8_integrated_guarded/endogenous_history.py": {
+      "bytes": 2724,
+      "sha256": "434930720668eabb6badb61be4d1f8f568af149c3df72b611f5966c09b295af0"
+    },
+    "brain6_native_m8_integrated_guarded/episodic_history.py": {
+      "bytes": 7288,
+      "sha256": "ef7de0275c7fa386f69825c6d90169f101065f6bd74ced3d8d72104af3da0c56"
+    },
+    "brain6_native_m8_integrated_guarded/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m8_integrated_guarded/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m8_integrated_guarded/foundation.py": {
+      "bytes": 20568,
+      "sha256": "dc55030ba35006cbbdc5e0687defd5ea9c1b642e462f63de867962b4f6889550"
+    },
+    "brain6_native_m8_integrated_guarded/fuel_adaptation.py": {
+      "bytes": 3994,
+      "sha256": "cda8db09078b84bc20e863dc34bffdf111f1dd494021e20be945e798329f867d"
+    },
+    "brain6_native_m8_integrated_guarded/group_motion.py": {
+      "bytes": 9143,
+      "sha256": "f4762983c7f41a13413fcd95dab285943b8138b0be82c6adfeafcd84aece9dbf"
+    },
+    "brain6_native_m8_integrated_guarded/guard_signature.log": {
+      "bytes": 71,
+      "sha256": "0cf24694a0ea08bea26ba0f59bde93f46766a8b092d996eb596941eb53626ca0"
+    },
+    "brain6_native_m8_integrated_guarded/guarded_integrated_tests.log": {
+      "bytes": 3148,
+      "sha256": "b3b62564918e0ea34f9bfb76a6385e2e033dd6a13ced757580d87321a9844628"
+    },
+    "brain6_native_m8_integrated_guarded/guarded_replay_signature.py": {
+      "bytes": 1209,
+      "sha256": "6e5968c1f299a55488981490d11a310b0f09ce44db3e807bddaefae2f9c1bd8f"
+    },
+    "brain6_native_m8_integrated_guarded/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m8_integrated_guarded/interoceptive_choice.py": {
+      "bytes": 4751,
+      "sha256": "ad8df92ddeeeda5ceabbbb820dde3a6fa47bddb8e2bff26554d017cae71446f0"
+    },
+    "brain6_native_m8_integrated_guarded/m4_integrated.py": {
+      "bytes": 4470,
+      "sha256": "fe5dab547275b2ac28adde6b7bd8acdeed02c8a9e14fc31bf73fe39db735a55d"
+    },
+    "brain6_native_m8_integrated_guarded/m5_integrated.py": {
+      "bytes": 6864,
+      "sha256": "cb5730436ae01ea6303e7b72998a6d462261f78fb3707724661de13902f63fb2"
+    },
+    "brain6_native_m8_integrated_guarded/m6_integrated.py": {
+      "bytes": 6966,
+      "sha256": "6a537f32894ef452e34dfdc9b195c358b303a71b84b04c24d5b6961015a97047"
+    },
+    "brain6_native_m8_integrated_guarded/m7_integrated.py": {
+      "bytes": 6536,
+      "sha256": "b6bc5c6178096c820c5fa98bcf02571fa8c646088adf91b6f11b99361050b001"
+    },
+    "brain6_native_m8_integrated_guarded/m8_integrated.py": {
+      "bytes": 2466,
+      "sha256": "9380aff306201258bc88c71401a29c190a89440b90d5aa39511fa358b14a2690"
+    },
+    "brain6_native_m8_integrated_guarded/m8_integrated_tests.log": {
+      "bytes": 1576,
+      "sha256": "fd2ac06113cf288b5749e87c2e58abaace4c591e1a8d2652c31644a921246946"
+    },
+    "brain6_native_m8_integrated_guarded/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m8_integrated_guarded/motion_outcomes.py": {
+      "bytes": 3991,
+      "sha256": "baf4fa5694e0be3019068953ffb6b10e9419456b2adc6371fd13248443186473"
+    },
+    "brain6_native_m8_integrated_guarded/native_history.py": {
+      "bytes": 8444,
+      "sha256": "59ca5b17884530c8c61af3e71eaf3fa9f76695265163cba3d46f6f3eb070457a"
+    },
+    "brain6_native_m8_integrated_guarded/native_motion.py": {
+      "bytes": 5021,
+      "sha256": "49717b9f9b1c5516c46fd9bfc93babcee7fcf1a7824f7b7c307532f8cb921f1b"
+    },
+    "brain6_native_m8_integrated_guarded/nutrient_transport.py": {
+      "bytes": 6673,
+      "sha256": "ad491ba4467b4244caf6ead02ed1f3747aede2df6cdb69ee8c4915897061c178"
+    },
+    "brain6_native_m8_integrated_guarded/outcome_history.py": {
+      "bytes": 5026,
+      "sha256": "8a28a01f5aafaab5fed580ed2064fcfbba87030f4e19b4e62bbea9b6b8249342"
+    },
+    "brain6_native_m8_integrated_guarded/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m8_integrated_guarded/scaled_run.py": {
+      "bytes": 3863,
+      "sha256": "c9eb9d865c47e1e2de4cf2412f31eb8a8275c4c2c9b3989485f65fc901cabd49"
+    },
+    "brain6_native_m8_integrated_guarded/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m8_integrated_guarded/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m8_integrated_guarded/test_digestion.py": {
+      "bytes": 5780,
+      "sha256": "5ebf5be59cd638bb46967a6b2fcbab3f2f5be8aea6bad7a6d4925c0614f3581d"
+    },
+    "brain6_native_m8_integrated_guarded/test_digestion_guards.py": {
+      "bytes": 2809,
+      "sha256": "dbad48660766b714d9a0814141ce9948764718ca587798868178a8df9735f130"
+    },
+    "brain6_native_m8_integrated_guarded/test_m7_integrated.py": {
+      "bytes": 5380,
+      "sha256": "550417332ec8929de150e961caec369440663d80e1939c64d12fdd98864f14ae"
+    },
+    "brain6_native_m8_integrated_guarded/test_m8_integrated.py": {
+      "bytes": 5780,
+      "sha256": "4989a66ffeaf60cdf6f068b305302edeeaff685bcf91da0604fdbe65f44bdf33"
+    },
+    "brain6_native_m8_integrated_guarded/tissue_native.py": {
+      "bytes": 7626,
+      "sha256": "7bf35b7252f09a27d996a57ea208c57547cb0930e829fd4d01e45431b348f189"
+    },
+    "brain6_native_m8_integrated_guarded/transport_episodes.py": {
+      "bytes": 8717,
+      "sha256": "c2d73c05281dc000b6ab4dd82b8ea890b0f0fb4dabccd9a1f890afb913a8ef22"
+    },
+    "brain6_native_m8_integrated_guarded/waste_clearance.py": {
+      "bytes": 8252,
+      "sha256": "74d30d0a9889396c7102dce6d89473c762fc21891b37be14af2e8a0a07b0a971"
+    },
+    "brain6_native_m9_active_persistence/README.md": {
+      "bytes": 1773,
+      "sha256": "37546354108fb510ca246f82fbde4b3a6d7d361d251b7761535baff783b673a9"
+    },
+    "brain6_native_m9_active_persistence/active_checkpoint.py": {
+      "bytes": 24376,
+      "sha256": "9eb40b673173e9aebd4d9e29bfcc40d45ee5e0f9a9908f9afa85dcf03f51aee4"
+    },
+    "brain6_native_m9_active_persistence/active_checkpoint_tests.log": {
+      "bytes": 3097,
+      "sha256": "27b03b98a93c3b5d5391178717b2549c6055e5f29fc86a7b3cb51354fb3c8f09"
+    },
+    "brain6_native_m9_active_persistence/export_replay.py": {
+      "bytes": 8242,
+      "sha256": "3904a2310528c29c8b71620ec53e66e57c4105c423e19b7c230b87987489415e"
+    },
+    "brain6_native_m9_active_persistence/runtime/acquisition_trial.py": {
+      "bytes": 3564,
+      "sha256": "99f0e42fdce979342dcf695e5f0209e1ad12c9e675caf15b2e9ee2ee67bfdd9c"
+    },
+    "brain6_native_m9_active_persistence/runtime/autonomous_signals.py": {
+      "bytes": 4252,
+      "sha256": "112e809b80ed636321d01d05e35d1e20def9ce1e6a2c5b605e18f22dde925c35"
+    },
+    "brain6_native_m9_active_persistence/runtime/cached_communication.py": {
+      "bytes": 1096,
+      "sha256": "28b960c8ab378d060cfa39809fea45c89c775be2d9fc487406ebcb32fbea8bd8"
+    },
+    "brain6_native_m9_active_persistence/runtime/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m9_active_persistence/runtime/communication.py": {
+      "bytes": 8078,
+      "sha256": "f98f9217477bb9172cedc1c60b8626cd1934f90afcd1c5b536637056448256e7"
+    },
+    "brain6_native_m9_active_persistence/runtime/digestion.py": {
+      "bytes": 12835,
+      "sha256": "e1c8f7e916087d93a427fcfb14653b393a58721065c0fc257c9a8b933500cf04"
+    },
+    "brain6_native_m9_active_persistence/runtime/digestion_episodes.py": {
+      "bytes": 11256,
+      "sha256": "4d1348b7b0df446c1412fe853841bf9acdb852626d377fec0f3c66f856e6757d"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m9_active_persistence/runtime/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m9_active_persistence/runtime/embodied.py": {
+      "bytes": 6900,
+      "sha256": "ed8466bbf1bd309bb836f90a206b45c9146e74dc106a1e43c7b4d54d3abecd7f"
+    },
+    "brain6_native_m9_active_persistence/runtime/endogenous_history.py": {
+      "bytes": 2724,
+      "sha256": "434930720668eabb6badb61be4d1f8f568af149c3df72b611f5966c09b295af0"
+    },
+    "brain6_native_m9_active_persistence/runtime/episodic_history.py": {
+      "bytes": 7288,
+      "sha256": "ef7de0275c7fa386f69825c6d90169f101065f6bd74ced3d8d72104af3da0c56"
+    },
+    "brain6_native_m9_active_persistence/runtime/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m9_active_persistence/runtime/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m9_active_persistence/runtime/foundation.py": {
+      "bytes": 20568,
+      "sha256": "dc55030ba35006cbbdc5e0687defd5ea9c1b642e462f63de867962b4f6889550"
+    },
+    "brain6_native_m9_active_persistence/runtime/fuel_adaptation.py": {
+      "bytes": 3994,
+      "sha256": "cda8db09078b84bc20e863dc34bffdf111f1dd494021e20be945e798329f867d"
+    },
+    "brain6_native_m9_active_persistence/runtime/group_motion.py": {
+      "bytes": 9143,
+      "sha256": "f4762983c7f41a13413fcd95dab285943b8138b0be82c6adfeafcd84aece9dbf"
+    },
+    "brain6_native_m9_active_persistence/runtime/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m9_active_persistence/runtime/interoceptive_choice.py": {
+      "bytes": 4948,
+      "sha256": "68f21bd44dea49aefe05e9cb5d3e985685e3b15f4651dd60c643b2ab3de8ae77"
+    },
+    "brain6_native_m9_active_persistence/runtime/m4_integrated.py": {
+      "bytes": 4470,
+      "sha256": "fe5dab547275b2ac28adde6b7bd8acdeed02c8a9e14fc31bf73fe39db735a55d"
+    },
+    "brain6_native_m9_active_persistence/runtime/m5_integrated.py": {
+      "bytes": 6864,
+      "sha256": "cb5730436ae01ea6303e7b72998a6d462261f78fb3707724661de13902f63fb2"
+    },
+    "brain6_native_m9_active_persistence/runtime/m6_integrated.py": {
+      "bytes": 6966,
+      "sha256": "6a537f32894ef452e34dfdc9b195c358b303a71b84b04c24d5b6961015a97047"
+    },
+    "brain6_native_m9_active_persistence/runtime/m7_integrated.py": {
+      "bytes": 6536,
+      "sha256": "b6bc5c6178096c820c5fa98bcf02571fa8c646088adf91b6f11b99361050b001"
+    },
+    "brain6_native_m9_active_persistence/runtime/m8_integrated.py": {
+      "bytes": 2466,
+      "sha256": "9380aff306201258bc88c71401a29c190a89440b90d5aa39511fa358b14a2690"
+    },
+    "brain6_native_m9_active_persistence/runtime/m9_integrated.py": {
+      "bytes": 4619,
+      "sha256": "357bb0dc5f8636b7a1ebe13bf6beaff0412ac9cfcaf360c36b064cc6c28b0780"
+    },
+    "brain6_native_m9_active_persistence/runtime/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m9_active_persistence/runtime/motion_outcomes.py": {
+      "bytes": 3991,
+      "sha256": "baf4fa5694e0be3019068953ffb6b10e9419456b2adc6371fd13248443186473"
+    },
+    "brain6_native_m9_active_persistence/runtime/native_history.py": {
+      "bytes": 8444,
+      "sha256": "59ca5b17884530c8c61af3e71eaf3fa9f76695265163cba3d46f6f3eb070457a"
+    },
+    "brain6_native_m9_active_persistence/runtime/native_motion.py": {
+      "bytes": 5021,
+      "sha256": "49717b9f9b1c5516c46fd9bfc93babcee7fcf1a7824f7b7c307532f8cb921f1b"
+    },
+    "brain6_native_m9_active_persistence/runtime/nutrient_transport.py": {
+      "bytes": 6673,
+      "sha256": "ad491ba4467b4244caf6ead02ed1f3747aede2df6cdb69ee8c4915897061c178"
+    },
+    "brain6_native_m9_active_persistence/runtime/outcome_history.py": {
+      "bytes": 5026,
+      "sha256": "8a28a01f5aafaab5fed580ed2064fcfbba87030f4e19b4e62bbea9b6b8249342"
+    },
+    "brain6_native_m9_active_persistence/runtime/respiration.py": {
+      "bytes": 7748,
+      "sha256": "06aa6d30ef7f52f5b9612cb45d727ed6419382b3ad94aa6790d88ba2602ae5c9"
+    },
+    "brain6_native_m9_active_persistence/runtime/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m9_active_persistence/runtime/scaled_run.py": {
+      "bytes": 3863,
+      "sha256": "c9eb9d865c47e1e2de4cf2412f31eb8a8275c4c2c9b3989485f65fc901cabd49"
+    },
+    "brain6_native_m9_active_persistence/runtime/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m9_active_persistence/runtime/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m9_active_persistence/runtime/spent_clearance.py": {
+      "bytes": 3203,
+      "sha256": "87c9b08b05240a25f1495e879396f556415eb9c5cccd47d98ae96e640379b2e1"
+    },
+    "brain6_native_m9_active_persistence/runtime/test_m9_integrated.py": {
+      "bytes": 9147,
+      "sha256": "5d50291c45e9591a0e40d7f27932120d6b43e3d3be445bf38915bb5676a5e300"
+    },
+    "brain6_native_m9_active_persistence/runtime/tissue_native.py": {
+      "bytes": 7626,
+      "sha256": "7bf35b7252f09a27d996a57ea208c57547cb0930e829fd4d01e45431b348f189"
+    },
+    "brain6_native_m9_active_persistence/runtime/transport_episodes.py": {
+      "bytes": 8717,
+      "sha256": "c2d73c05281dc000b6ab4dd82b8ea890b0f0fb4dabccd9a1f890afb913a8ef22"
+    },
+    "brain6_native_m9_active_persistence/runtime/waste_clearance.py": {
+      "bytes": 8252,
+      "sha256": "74d30d0a9889396c7102dce6d89473c762fc21891b37be14af2e8a0a07b0a971"
+    },
+    "brain6_native_m9_active_persistence/test_active_checkpoint.py": {
+      "bytes": 14961,
+      "sha256": "da749c726620b56b84284b53194fa3811004c6319c4d03aa4a0874c6f3ac6843"
+    },
+    "brain6_native_m9_integrated/M9_INTEGRATED_SHA256.txt": {
+      "bytes": 416,
+      "sha256": "3ac11918773f5b3945105e4c36270fbd98e47d4b66154d86ad153767cc0f4b7e"
+    },
+    "brain6_native_m9_integrated/README.md": {
+      "bytes": 5892,
+      "sha256": "583110425d95f0d163d422168c453c9864550ddc06450f7eb8c9b48e062716e7"
+    },
+    "brain6_native_m9_integrated/acquisition_trial.py": {
+      "bytes": 3564,
+      "sha256": "99f0e42fdce979342dcf695e5f0209e1ad12c9e675caf15b2e9ee2ee67bfdd9c"
+    },
+    "brain6_native_m9_integrated/autonomous_signals.py": {
+      "bytes": 4252,
+      "sha256": "112e809b80ed636321d01d05e35d1e20def9ce1e6a2c5b605e18f22dde925c35"
+    },
+    "brain6_native_m9_integrated/cached_communication.py": {
+      "bytes": 1096,
+      "sha256": "28b960c8ab378d060cfa39809fea45c89c775be2d9fc487406ebcb32fbea8bd8"
+    },
+    "brain6_native_m9_integrated/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m9_integrated/communication.py": {
+      "bytes": 8078,
+      "sha256": "f98f9217477bb9172cedc1c60b8626cd1934f90afcd1c5b536637056448256e7"
+    },
+    "brain6_native_m9_integrated/digestion.py": {
+      "bytes": 12835,
+      "sha256": "e1c8f7e916087d93a427fcfb14653b393a58721065c0fc257c9a8b933500cf04"
+    },
+    "brain6_native_m9_integrated/digestion_episodes.py": {
+      "bytes": 11256,
+      "sha256": "4d1348b7b0df446c1412fe853841bf9acdb852626d377fec0f3c66f856e6757d"
+    },
+    "brain6_native_m9_integrated/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m9_integrated/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m9_integrated/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m9_integrated/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m9_integrated/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m9_integrated/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m9_integrated/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m9_integrated/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m9_integrated/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m9_integrated/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m9_integrated/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m9_integrated/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m9_integrated/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m9_integrated/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m9_integrated/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m9_integrated/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m9_integrated/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m9_integrated/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m9_integrated/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m9_integrated/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m9_integrated/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m9_integrated/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m9_integrated/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m9_integrated/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m9_integrated/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m9_integrated/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m9_integrated/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m9_integrated/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m9_integrated/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m9_integrated/embodied.py": {
+      "bytes": 6900,
+      "sha256": "ed8466bbf1bd309bb836f90a206b45c9146e74dc106a1e43c7b4d54d3abecd7f"
+    },
+    "brain6_native_m9_integrated/endogenous_history.py": {
+      "bytes": 2724,
+      "sha256": "434930720668eabb6badb61be4d1f8f568af149c3df72b611f5966c09b295af0"
+    },
+    "brain6_native_m9_integrated/episodic_history.py": {
+      "bytes": 7288,
+      "sha256": "ef7de0275c7fa386f69825c6d90169f101065f6bd74ced3d8d72104af3da0c56"
+    },
+    "brain6_native_m9_integrated/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m9_integrated/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m9_integrated/foundation.py": {
+      "bytes": 20568,
+      "sha256": "dc55030ba35006cbbdc5e0687defd5ea9c1b642e462f63de867962b4f6889550"
+    },
+    "brain6_native_m9_integrated/fuel_adaptation.py": {
+      "bytes": 3994,
+      "sha256": "cda8db09078b84bc20e863dc34bffdf111f1dd494021e20be945e798329f867d"
+    },
+    "brain6_native_m9_integrated/group_motion.py": {
+      "bytes": 9143,
+      "sha256": "f4762983c7f41a13413fcd95dab285943b8138b0be82c6adfeafcd84aece9dbf"
+    },
+    "brain6_native_m9_integrated/growth_probe.log": {
+      "bytes": 455,
+      "sha256": "aaf2eb27163031bf9218cd2547d5c0b6de785067522cf410bf258a8aacc0f86e"
+    },
+    "brain6_native_m9_integrated/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m9_integrated/interoceptive_choice.py": {
+      "bytes": 4948,
+      "sha256": "68f21bd44dea49aefe05e9cb5d3e985685e3b15f4651dd60c643b2ab3de8ae77"
+    },
+    "brain6_native_m9_integrated/m4_integrated.py": {
+      "bytes": 4470,
+      "sha256": "fe5dab547275b2ac28adde6b7bd8acdeed02c8a9e14fc31bf73fe39db735a55d"
+    },
+    "brain6_native_m9_integrated/m5_integrated.py": {
+      "bytes": 6864,
+      "sha256": "cb5730436ae01ea6303e7b72998a6d462261f78fb3707724661de13902f63fb2"
+    },
+    "brain6_native_m9_integrated/m6_integrated.py": {
+      "bytes": 6966,
+      "sha256": "6a537f32894ef452e34dfdc9b195c358b303a71b84b04c24d5b6961015a97047"
+    },
+    "brain6_native_m9_integrated/m7_integrated.py": {
+      "bytes": 6536,
+      "sha256": "b6bc5c6178096c820c5fa98bcf02571fa8c646088adf91b6f11b99361050b001"
+    },
+    "brain6_native_m9_integrated/m8_integrated.py": {
+      "bytes": 2466,
+      "sha256": "9380aff306201258bc88c71401a29c190a89440b90d5aa39511fa358b14a2690"
+    },
+    "brain6_native_m9_integrated/m9_integrated.py": {
+      "bytes": 4619,
+      "sha256": "357bb0dc5f8636b7a1ebe13bf6beaff0412ac9cfcaf360c36b064cc6c28b0780"
+    },
+    "brain6_native_m9_integrated/m9_integrated_tests.log": {
+      "bytes": 2200,
+      "sha256": "b48238113d952ca86a86fc2653678645421630f117c46162c8eb01e2138f700c"
+    },
+    "brain6_native_m9_integrated/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m9_integrated/motion_outcomes.py": {
+      "bytes": 3991,
+      "sha256": "baf4fa5694e0be3019068953ffb6b10e9419456b2adc6371fd13248443186473"
+    },
+    "brain6_native_m9_integrated/native_history.py": {
+      "bytes": 8444,
+      "sha256": "59ca5b17884530c8c61af3e71eaf3fa9f76695265163cba3d46f6f3eb070457a"
+    },
+    "brain6_native_m9_integrated/native_motion.py": {
+      "bytes": 5021,
+      "sha256": "49717b9f9b1c5516c46fd9bfc93babcee7fcf1a7824f7b7c307532f8cb921f1b"
+    },
+    "brain6_native_m9_integrated/nutrient_transport.py": {
+      "bytes": 6673,
+      "sha256": "ad491ba4467b4244caf6ead02ed1f3747aede2df6cdb69ee8c4915897061c178"
+    },
+    "brain6_native_m9_integrated/outcome_history.py": {
+      "bytes": 5026,
+      "sha256": "8a28a01f5aafaab5fed580ed2064fcfbba87030f4e19b4e62bbea9b6b8249342"
+    },
+    "brain6_native_m9_integrated/respiration.py": {
+      "bytes": 7748,
+      "sha256": "06aa6d30ef7f52f5b9612cb45d727ed6419382b3ad94aa6790d88ba2602ae5c9"
+    },
+    "brain6_native_m9_integrated/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m9_integrated/scaled_run.py": {
+      "bytes": 3863,
+      "sha256": "c9eb9d865c47e1e2de4cf2412f31eb8a8275c4c2c9b3989485f65fc901cabd49"
+    },
+    "brain6_native_m9_integrated/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m9_integrated/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m9_integrated/spent_clearance.py": {
+      "bytes": 3203,
+      "sha256": "87c9b08b05240a25f1495e879396f556415eb9c5cccd47d98ae96e640379b2e1"
+    },
+    "brain6_native_m9_integrated/test_m9_integrated.py": {
+      "bytes": 9147,
+      "sha256": "5d50291c45e9591a0e40d7f27932120d6b43e3d3be445bf38915bb5676a5e300"
+    },
+    "brain6_native_m9_integrated/tissue_native.py": {
+      "bytes": 7626,
+      "sha256": "7bf35b7252f09a27d996a57ea208c57547cb0930e829fd4d01e45431b348f189"
+    },
+    "brain6_native_m9_integrated/transport_episodes.py": {
+      "bytes": 8717,
+      "sha256": "c2d73c05281dc000b6ab4dd82b8ea890b0f0fb4dabccd9a1f890afb913a8ef22"
+    },
+    "brain6_native_m9_integrated/waste_clearance.py": {
+      "bytes": 8252,
+      "sha256": "74d30d0a9889396c7102dce6d89473c762fc21891b37be14af2e8a0a07b0a971"
+    },
+    "brain6_native_m9_scale128/M9_INTEGRATED_SHA256.txt": {
+      "bytes": 416,
+      "sha256": "3ac11918773f5b3945105e4c36270fbd98e47d4b66154d86ad153767cc0f4b7e"
+    },
+    "brain6_native_m9_scale128/README.md": {
+      "bytes": 5892,
+      "sha256": "583110425d95f0d163d422168c453c9864550ddc06450f7eb8c9b48e062716e7"
+    },
+    "brain6_native_m9_scale128/README_SCALE_M9.md": {
+      "bytes": 7287,
+      "sha256": "133783d13fc3c03434da0a08b25fb4e35b4f5dc50262fa11fd22ea1f56f7153c"
+    },
+    "brain6_native_m9_scale128/SCALED_SEED_IDENTITIES.txt": {
+      "bytes": 509,
+      "sha256": "bd478cca8142f4e6eddab8dc99a6e05efb6b06e4cd6ca6ebb7548eeff759ecc2"
+    },
+    "brain6_native_m9_scale128/acquisition_trial.py": {
+      "bytes": 3564,
+      "sha256": "99f0e42fdce979342dcf695e5f0209e1ad12c9e675caf15b2e9ee2ee67bfdd9c"
+    },
+    "brain6_native_m9_scale128/autonomous_signals.py": {
+      "bytes": 4252,
+      "sha256": "112e809b80ed636321d01d05e35d1e20def9ce1e6a2c5b605e18f22dde925c35"
+    },
+    "brain6_native_m9_scale128/baseline_signature.log": {
+      "bytes": 78,
+      "sha256": "3dbe324ad498e3d123f57fb733814d913a8cac76cf59bf2127cc7c60ba8e8bfb"
+    },
+    "brain6_native_m9_scale128/birth_guard.py": {
+      "bytes": 2476,
+      "sha256": "e0fa770676c833b8cbaa122170fbb795c20c807b633e5579f52e0786bec6e3f9"
+    },
+    "brain6_native_m9_scale128/cached_communication.py": {
+      "bytes": 1096,
+      "sha256": "28b960c8ab378d060cfa39809fea45c89c775be2d9fc487406ebcb32fbea8bd8"
+    },
+    "brain6_native_m9_scale128/candidate_signature.log": {
+      "bytes": 78,
+      "sha256": "3dbe324ad498e3d123f57fb733814d913a8cac76cf59bf2127cc7c60ba8e8bfb"
+    },
+    "brain6_native_m9_scale128/charge.py": {
+      "bytes": 11878,
+      "sha256": "ebd26413c9c26bfde1d95c5fd484f8c38fa4ad556e9d6031dd230f4e57793909"
+    },
+    "brain6_native_m9_scale128/communication.py": {
+      "bytes": 8078,
+      "sha256": "f98f9217477bb9172cedc1c60b8626cd1934f90afcd1c5b536637056448256e7"
+    },
+    "brain6_native_m9_scale128/digestion.py": {
+      "bytes": 13353,
+      "sha256": "aad8a4ec50f0b2496c870c972e084cc47eddb8bd5f49e8d2b5c1cf4507d1b245"
+    },
+    "brain6_native_m9_scale128/digestion_episodes.py": {
+      "bytes": 11256,
+      "sha256": "4d1348b7b0df446c1412fe853841bf9acdb852626d377fec0f3c66f856e6757d"
+    },
+    "brain6_native_m9_scale128/digital_science/__init__.py": {
+      "bytes": 45,
+      "sha256": "e83a618593d1848195b99d60b8becf5a22f873540de9cea3138d669dd993abc0"
+    },
+    "brain6_native_m9_scale128/digital_science/autocatalytic_network.py": {
+      "bytes": 10988,
+      "sha256": "721754b25519895efd71f1984bd9ff39d7bf063cafce6d1bd9c329eda2349c86"
+    },
+    "brain6_native_m9_scale128/digital_science/compartment_gradients.py": {
+      "bytes": 7366,
+      "sha256": "e19cbed699ea628f2cb577696a5a77cb1a5d24173a05ac929eea60708db00a13"
+    },
+    "brain6_native_m9_scale128/digital_science/compartmentalization.py": {
+      "bytes": 5676,
+      "sha256": "5a29fb0de230ea7d552eec0177f1a08bd725eae6da43ea6cdfaea000762b46f8"
+    },
+    "brain6_native_m9_scale128/digital_science/energy_flow_reactions.py": {
+      "bytes": 10235,
+      "sha256": "ac095f85270a9562c5fca1c838a8b584db8356d631bb6f3f90f877390cfd1ac5"
+    },
+    "brain6_native_m9_scale128/digital_science/multi_step_reactions.py": {
+      "bytes": 8321,
+      "sha256": "7f238bd56e525f3eddc3eda3fa3ee6f869b9c57b16f4e84d45359366d9b833b8"
+    },
+    "brain6_native_m9_scale128/digital_science/primitive_metabolism.py": {
+      "bytes": 8381,
+      "sha256": "67772b9c5dba38aea412a8476578104ed3f2ec6bd456ca8a5bfa651abee74c76"
+    },
+    "brain6_native_m9_scale128/digital_science/proto_cell.py": {
+      "bytes": 8361,
+      "sha256": "8f62d89b0260081193b4e7fe9cf36e3b0ac814997c1d3872d72c53479e1173d5"
+    },
+    "brain6_native_m9_scale128/digital_science/reaction_kinetics.py": {
+      "bytes": 5871,
+      "sha256": "7be992f03516b88a276231cbdc2bb3032146dbfb6b95e41ea162a580e611c022"
+    },
+    "brain6_native_m9_scale128/digital_science/replication_templating.py": {
+      "bytes": 7449,
+      "sha256": "032d26a8d46df24da05d1fd7b0fa6e731537746044d3e26eb8f9896b64304345"
+    },
+    "brain6_native_m9_scale128/digital_science/selective_boundaries.py": {
+      "bytes": 3975,
+      "sha256": "f95eaec61bc4a66241d0584483c959983da5ae32f349f4e1afd6ea048290413c"
+    },
+    "brain6_native_m9_scale128/digital_science/self_maintaining_network.py": {
+      "bytes": 8123,
+      "sha256": "6a3f241f018c53d79756a67df418565f82c7af43b02f164b8ee26fceaaba4598"
+    },
+    "brain6_native_m9_scale128/digital_science/spatial_fields.py": {
+      "bytes": 8303,
+      "sha256": "3e9469b99b6a51dd46d68b53692908eb63b8e95c3525dd1d4020254151f2f95b"
+    },
+    "brain6_native_m9_scale128/digital_science/substrate/__init__.py": {
+      "bytes": 41,
+      "sha256": "3545a2e715a6f1a54749d2de8dc97d5dbdc944c0ab9516d963515ec5fe4c83bc"
+    },
+    "brain6_native_m9_scale128/digital_science/substrate/atoms/__init__.py": {
+      "bytes": 251,
+      "sha256": "1d31f9e3c236e2e69c41b13baea2c41cf901671557b1f5468e6dfaa4c251a8d9"
+    },
+    "brain6_native_m9_scale128/digital_science/substrate/atoms/atom.py": {
+      "bytes": 1155,
+      "sha256": "0b83d273e4b77dc0044e997f2fe4a9ba5ff453948e7899d340067f1d0a942291"
+    },
+    "brain6_native_m9_scale128/digital_science/substrate/atoms/bonds.py": {
+      "bytes": 5538,
+      "sha256": "aa9faf405c504834a42631dc52d6f01382c0d8c257996194aeafa8bf519df0bb"
+    },
+    "brain6_native_m9_scale128/digital_science/substrate/atoms/interaction.py": {
+      "bytes": 1323,
+      "sha256": "e07e5dc537807b25228f37f08c2c65cab9525cd64e547dd6b32ffd7cba857c16"
+    },
+    "brain6_native_m9_scale128/digital_science/substrate/atoms/medium.py": {
+      "bytes": 2254,
+      "sha256": "51ad74d378888895b52093852337540f7ed83ae7d803e59472c46fb67c23f420"
+    },
+    "brain6_native_m9_scale128/digital_science/unknown_development/__init__.py": {
+      "bytes": 55,
+      "sha256": "0c759dfd599fe2fde6ecec104c2ef878679880d2f55b3fca3ee64e8a05f2e976"
+    },
+    "brain6_native_m9_scale128/digital_science/unknown_development/cellular_communication.py": {
+      "bytes": 7602,
+      "sha256": "3ad781c91abda899dd1fb75e600a63d8aa6824f13ad171eb53de988163293be8"
+    },
+    "brain6_native_m9_scale128/digital_science/unknown_development/cellular_origin.py": {
+      "bytes": 6802,
+      "sha256": "0cb893c2cc1cdcc6f827455356d2a1f962b7ac2bbfa93149894f481a72fbd3ff"
+    },
+    "brain6_native_m9_scale128/digital_science/unknown_development/cellular_population.py": {
+      "bytes": 23401,
+      "sha256": "ae32317c04dc9e4da858afd7f7f04f48c4854fd1367eaa3179b75686c3f41ff5"
+    },
+    "brain6_native_m9_scale128/digital_science/unknown_development/developmental_genome.py": {
+      "bytes": 19628,
+      "sha256": "314f23f8feef2e0e4e4cd26f08c469760fbc253e30cd0cc8e11a380b3074e0d5"
+    },
+    "brain6_native_m9_scale128/digital_science/unknown_development/developmental_seed.py": {
+      "bytes": 6429,
+      "sha256": "6c44a8dc45ad5c378387a23f169651459f62acb8946c42a9d2cb5181b728c8aa"
+    },
+    "brain6_native_m9_scale128/digital_science/unknown_development/morphogen_field.py": {
+      "bytes": 4772,
+      "sha256": "bc6395959b28b9917b394f48855c0f8d9638dabd06495e257afdc6ccd5974463"
+    },
+    "brain6_native_m9_scale128/digital_science/unknown_development/morphogenesis.py": {
+      "bytes": 14828,
+      "sha256": "5c8a8e54be737609d24e959c8fe203616d1d66f539ffac78ec881c5121c7d8e8"
+    },
+    "brain6_native_m9_scale128/digital_science/unknown_development/neural_developmental_conditions_163.py": {
+      "bytes": 14093,
+      "sha256": "6649584ac4b0e0531f527ea73304f4e727dc5943b2e427dace7351f7243c9a1e"
+    },
+    "brain6_native_m9_scale128/digital_science/unknown_development/tissue_development.py": {
+      "bytes": 7359,
+      "sha256": "d2c575c16d7d3aa5287f42c9fbaf3d56f159b2faceabae0ee37a9586c172590c"
+    },
+    "brain6_native_m9_scale128/embodied.py": {
+      "bytes": 7208,
+      "sha256": "98864dd0ef69d050b460d25c0f5e54c588314db6ecd1712f73c6efc3f8842464"
+    },
+    "brain6_native_m9_scale128/endogenous_history.py": {
+      "bytes": 2724,
+      "sha256": "434930720668eabb6badb61be4d1f8f568af149c3df72b611f5966c09b295af0"
+    },
+    "brain6_native_m9_scale128/episodic_history.py": {
+      "bytes": 7288,
+      "sha256": "ef7de0275c7fa386f69825c6d90169f101065f6bd74ced3d8d72104af3da0c56"
+    },
+    "brain6_native_m9_scale128/exact_regulator.py": {
+      "bytes": 2440,
+      "sha256": "fb33a41b6ba05814bd59a1110f90672126f747fe72d9f35227a72979b0ec0b3c"
+    },
+    "brain6_native_m9_scale128/exact_voxel.py": {
+      "bytes": 1382,
+      "sha256": "486a4d2330aeea0e2b591363be2e816a7d1a9f26d190d0b466802b9e350baed4"
+    },
+    "brain6_native_m9_scale128/expression.py": {
+      "bytes": 9498,
+      "sha256": "267665be990a3fdcf3aa5642600061cd1a9da000f8aefa35fb5d96aa1962fd20"
+    },
+    "brain6_native_m9_scale128/foundation.py": {
+      "bytes": 21335,
+      "sha256": "4cbd183f615dd8d3d6d454b0a39a05a88fad183813dba32088d05a0266e7e6fd"
+    },
+    "brain6_native_m9_scale128/fuel_adaptation.py": {
+      "bytes": 3994,
+      "sha256": "cda8db09078b84bc20e863dc34bffdf111f1dd494021e20be945e798329f867d"
+    },
+    "brain6_native_m9_scale128/group_motion.py": {
+      "bytes": 9143,
+      "sha256": "f4762983c7f41a13413fcd95dab285943b8138b0be82c6adfeafcd84aece9dbf"
+    },
+    "brain6_native_m9_scale128/integrated.py": {
+      "bytes": 6061,
+      "sha256": "9576f21ebbc148b6acd12b36650e46b2f3d18d7b6b06234d41b08bda07ccc702"
+    },
+    "brain6_native_m9_scale128/interoceptive_choice.py": {
+      "bytes": 4948,
+      "sha256": "68f21bd44dea49aefe05e9cb5d3e985685e3b15f4651dd60c643b2ab3de8ae77"
+    },
+    "brain6_native_m9_scale128/m4_integrated.py": {
+      "bytes": 4470,
+      "sha256": "fe5dab547275b2ac28adde6b7bd8acdeed02c8a9e14fc31bf73fe39db735a55d"
+    },
+    "brain6_native_m9_scale128/m5_integrated.py": {
+      "bytes": 6864,
+      "sha256": "cb5730436ae01ea6303e7b72998a6d462261f78fb3707724661de13902f63fb2"
+    },
+    "brain6_native_m9_scale128/m6_integrated.py": {
+      "bytes": 6966,
+      "sha256": "6a537f32894ef452e34dfdc9b195c358b303a71b84b04c24d5b6961015a97047"
+    },
+    "brain6_native_m9_scale128/m7_integrated.py": {
+      "bytes": 6536,
+      "sha256": "b6bc5c6178096c820c5fa98bcf02571fa8c646088adf91b6f11b99361050b001"
+    },
+    "brain6_native_m9_scale128/m8_integrated.py": {
+      "bytes": 2466,
+      "sha256": "9380aff306201258bc88c71401a29c190a89440b90d5aa39511fa358b14a2690"
+    },
+    "brain6_native_m9_scale128/m9_integrated.py": {
+      "bytes": 4742,
+      "sha256": "7f62a69a94bf26381a030d521c487ea3a97ac32378f2049b95f8864b680727f7"
+    },
+    "brain6_native_m9_scale128/maintenance.py": {
+      "bytes": 9359,
+      "sha256": "8f5915fa18180e1a709e01c09acd3c720a5a5a22f446bf23d576bd39a32b3bc3"
+    },
+    "brain6_native_m9_scale128/motion_outcomes.py": {
+      "bytes": 3991,
+      "sha256": "baf4fa5694e0be3019068953ffb6b10e9419456b2adc6371fd13248443186473"
+    },
+    "brain6_native_m9_scale128/native_history.py": {
+      "bytes": 8444,
+      "sha256": "59ca5b17884530c8c61af3e71eaf3fa9f76695265163cba3d46f6f3eb070457a"
+    },
+    "brain6_native_m9_scale128/native_motion.py": {
+      "bytes": 5021,
+      "sha256": "49717b9f9b1c5516c46fd9bfc93babcee7fcf1a7824f7b7c307532f8cb921f1b"
+    },
+    "brain6_native_m9_scale128/nutrient_transport.py": {
+      "bytes": 7192,
+      "sha256": "12a490ca39512d3c3f9805104a04cf12729f06214dd149b9b7b05dd67660f7d3"
+    },
+    "brain6_native_m9_scale128/outcome_history.py": {
+      "bytes": 5026,
+      "sha256": "8a28a01f5aafaab5fed580ed2064fcfbba87030f4e19b4e62bbea9b6b8249342"
+    },
+    "brain6_native_m9_scale128/respiration.py": {
+      "bytes": 8233,
+      "sha256": "f642c672387dc11ac7bed974376f3e67b637128a4ed0a98c68d959f43004c3f5"
+    },
+    "brain6_native_m9_scale128/scale128.log": {
+      "bytes": 16706,
+      "sha256": "e9d16a98540ac5369353068bd300dd0370268085c1780f1d270bbaa83661f3f3"
+    },
+    "brain6_native_m9_scale128/scale32.log": {
+      "bytes": 15653,
+      "sha256": "0a6b921535f57d2c8435eaf593efc0ebde647020235f7b5f0581c2aefa01a81d"
+    },
+    "brain6_native_m9_scale128/scale64.log": {
+      "bytes": 15672,
+      "sha256": "c5005ee4dbe774ce463a4eee0813d92ca5ff2255148e17e201c9c3418cfbd708"
+    },
+    "brain6_native_m9_scale128/scale_m9.py": {
+      "bytes": 9609,
+      "sha256": "21e340606590bfc58b7cab8e907becdab5f8451151505224d8fbf3031160f881"
+    },
+    "brain6_native_m9_scale128/scale_regression.log": {
+      "bytes": 2200,
+      "sha256": "79a163ca177d1b873b1b55f36c92fd7f16942b19607bceb8a0b96ff6c2f7dfbe"
+    },
+    "brain6_native_m9_scale128/scale_spatial.py": {
+      "bytes": 3252,
+      "sha256": "2ec5108ed894f61aecc8ade4b331583c38f8fc1c51545e6ad06ee92bdacbfab8"
+    },
+    "brain6_native_m9_scale128/scaled_run.py": {
+      "bytes": 3863,
+      "sha256": "c9eb9d865c47e1e2de4cf2412f31eb8a8275c4c2c9b3989485f65fc901cabd49"
+    },
+    "brain6_native_m9_scale128/seed128_spacious.json": {
+      "bytes": 196350,
+      "sha256": "de23bdbf4f1dc6254be2890a934e9b39b15aee3b4b3d2af56f3ca437cd1dc118"
+    },
+    "brain6_native_m9_scale128/seed16_inner.json": {
+      "bytes": 22598,
+      "sha256": "3a6ef3d48a6ac8b482bd21e9532f7ea621c4c2060458589b4937bc17475c05ed"
+    },
+    "brain6_native_m9_scale128/seed32_spacious.json": {
+      "bytes": 196273,
+      "sha256": "7333e384b95009318254be6cbb4ed676b8b46e84c8d2ae6022583169488ff2b1"
+    },
+    "brain6_native_m9_scale128/seed64_spacious.json": {
+      "bytes": 196119,
+      "sha256": "28974d55ab5367316476a84514fb6863d26c7cd0afb93755b502f8ebe90bfe79"
+    },
+    "brain6_native_m9_scale128/spatial_cache.py": {
+      "bytes": 862,
+      "sha256": "e09505daae9e9c65bdf7aa4f7d65b0e30a1b8070d4c0c942894d78807afde3a0"
+    },
+    "brain6_native_m9_scale128/spent_clearance.py": {
+      "bytes": 3203,
+      "sha256": "87c9b08b05240a25f1495e879396f556415eb9c5cccd47d98ae96e640379b2e1"
+    },
+    "brain6_native_m9_scale128/test_m9_integrated.py": {
+      "bytes": 9147,
+      "sha256": "5d50291c45e9591a0e40d7f27932120d6b43e3d3be445bf38915bb5676a5e300"
+    },
+    "brain6_native_m9_scale128/tissue_native.py": {
+      "bytes": 8263,
+      "sha256": "31833055a437c474f91e3a8d8ed010739dbbeb48217253a2a973e62255fdad50"
+    },
+    "brain6_native_m9_scale128/transport_episodes.py": {
+      "bytes": 8717,
+      "sha256": "c2d73c05281dc000b6ab4dd82b8ea890b0f0fb4dabccd9a1f890afb913a8ef22"
+    },
+    "brain6_native_m9_scale128/verify_logs.py": {
+      "bytes": 1080,
+      "sha256": "fd0af4c6a4a1cccef0390fecbfa1d1ed733b6ccb47b704fcd1cf4bda78f9a96b"
+    },
+    "brain6_native_m9_scale128/verify_m9_exact.py": {
+      "bytes": 1205,
+      "sha256": "9ed078ecff8e663401e2caf7d1dabb07120009b53cf1927d5ac1728d8d0821f3"
+    },
+    "brain6_native_m9_scale128/waste_clearance.py": {
+      "bytes": 8252,
+      "sha256": "74d30d0a9889396c7102dce6d89473c762fc21891b37be14af2e8a0a07b0a971"
+    },
+    "evidence/scope.txt": {
+      "bytes": 447,
+      "sha256": "9edcf24985e40b1743b0984915156c29925f68a5e933a71ddf5450c277877f52"
+    }
+  },
+  "format": "unknown_brain6_source_review_m13_v1",
+  "original_archive_modules_verified": 319,
+  "source_only": true
+}
