@@ -1,6 +1,6 @@
 # Unknown — Brain 6 research source review
 
-**Latest verified update (December 24, 2026): [T338 development report](DEVELOPMENT_2026-12-24.md).** The continuous native lineage has 6,799 living simulated cells. Read the new report for actual body-derived motivation and recovery tests, the same-clock source decision attachment, and verified limits. Earlier snapshots below are retained as historical evidence.
+**Latest verified update (December 25, 2026): [T339 development report](DEVELOPMENT_2026-12-24.md#december-25-0104-cst--t339-recovered-and-independently-verified).** The continuous native lineage has 6,865 living simulated cells (66 native funded daughters, all 6,799 prior cells maintained). The exact body, four original sidecars, cognition and history independently reopened. The report also documents separate adaptive-memory and body-derived regulation trials, their matched controls, and the current limits. Earlier snapshots below are retained as historical evidence.
 
 
 Unknown is an experimental digital organism, developed bottom-up from finite simulated material, chemical energy and local cell processes using the original project's physical substrate. Brain 6 is a new founder lineage experiment; earlier Brain 5 is comparison evidence only. This is research software, not a chatbot, a real biological organism, or evidence of subjective consciousness.
