@@ -47,3 +47,23 @@ Detached actual T377 geometry benchmark: 114 cells, 77 patches, 235 exactly iden
 ## What remains
 
 Extend the native world with physically conserved challenges and matched sham controls to test actual environmental effects on bodily regulation, paid memory and future behavior; demonstrate sustained body-wide generalization and immune/cognitive specificity. Maintain exact typed checkpoint/recovery and independent agents. The latest portable offline runtime and complete private raw archives are available to the owner; this public summary contains no protected state or source archive.
+
+
+## T390: expanded native world and route-aware actual growth
+
+| Research tick | Actual living cells | Admitted cognitive owners | Funded births |
+| --- | ---: | ---: | ---: |
+| T387 | 134 | 131 | 3 |
+| T388 | 138 | 134 | 4 |
+| T389 | 139 | 138 | 1 |
+| T390 | 146 | 139 | 7 |
+
+The exact T386 parent was continued for four original native physical clocks. At T390 three of seven actual daughters were accepted at alternative native-evaluated positions; no accepted original position was displaced. Four clocks paid 542 maintenance receipts, 515 new physically grounded body-memory records, 382 movements, 530 immune owner rows, 420 neural executions, 495 body-response computations and seven spikes. T390 recorded 2,687 occupied material voxels and 288 exterior transfer receipts during the last native clock. Final combined matter residual 4.55e-13, energy −3.18e-12, charge 1.11e-16; whole-world matter residual zero. Conservation remains in native computational units.
+
+## Matched physical environmental pulse at T388 (separate challenge lineage)
+
+Both arms used an identical conserved exterior fuel relocation plan (1.4375 units moved; path mass 8.90625), same original body and equal movement budget. Both reached 138 living, 134 admitted, 392 maintenance receipts each. Focal actual fuel uptake and oxidation were identical. At T388 owner 6 differed in complementary uptake (.19 vs .20), with one paid template copy in sham and none in challenge, body reserve difference .120073, arousal-model difference .045243, release-gain difference .028277. This establishes a physical environmental effect on development and internal regulation, not a demonstrated fuel-shortage response, subjective emotion or general intelligence. Raw paired archives remain private.
+
+## Offline owner portability
+
+The T390 V5 package contains its exact native body/history, recovered original source archive, typed checkpoint, optional offline supervisor and recorded physical viewer. Linux staging and source installation passed; 115 payload members independently CRC/SHA/size/mode verified. The physical clock requires no language model or external API. Android execution and full end-to-end speed remain unverified. Private raw data and owner-only links remain private.
